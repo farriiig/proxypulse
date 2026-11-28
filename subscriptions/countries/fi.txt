@@ -1,1 +1,2 @@
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2&type=tcp&headerType=none#🇺🇸
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443?security=reality&encryption=none&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lesson10.schoolpizorbz.xyz&sid=c9899c71959d69e4#🇫🇮
+vless://da14e323-6af7-406f-a5c2-1eb7975ada8b@mail1.besttotaldns.com:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=mail1.besttotaldns.com#🇫🇮
