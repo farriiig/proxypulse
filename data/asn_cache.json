@@ -410,7 +410,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-27T13:21:25Z"
+    "fetched_at": "2026-11-28T16:58:32Z"
   },
   "193.29.139.171": {
     "asn": 47172,
@@ -515,7 +515,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-27T13:21:25Z"
+    "fetched_at": "2026-11-28T16:58:32Z"
   },
   "193.29.139.131": {
     "asn": 47172,
@@ -578,14 +578,14 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-28T23:19:00Z"
+    "fetched_at": "2026-11-28T16:58:32Z"
   },
   "193.29.139.219": {
     "asn": 47172,
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-28T23:19:00Z"
+    "fetched_at": "2026-11-28T16:58:32Z"
   },
   "193.29.139.196": {
     "asn": 47172,
@@ -6780,7 +6780,7 @@
     "org": "Private Customer",
     "isp": "GTHost",
     "country_code": "IT",
-    "fetched_at": "2026-10-22T22:26:50Z"
+    "fetched_at": "2026-11-28T16:58:32Z"
   },
   "80.174.118.87": {
     "asn": 30088,
@@ -11548,5 +11548,61 @@
     "isp": "Hetzner Online GmbH",
     "country_code": "DE",
     "fetched_at": "2026-11-28T08:02:04Z"
+  },
+  "66.94.113.190": {
+    "asn": 40021,
+    "org": "Contabo Inc.",
+    "isp": "Contabo Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "2a05:9403::1629": {
+    "asn": 204957,
+    "org": "Green Floid LLC",
+    "isp": "ROUTE 95 LLC",
+    "country_code": "CZ",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "165.231.170.19": {
+    "asn": 58065,
+    "org": "SA",
+    "isp": "Orion Network Limited",
+    "country_code": "FI",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "47.74.0.207": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "47.74.9.21": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "47.91.16.50": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "47.91.31.150": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-28T16:58:32Z"
+  },
+  "8.216.18.173": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-28T16:58:32Z"
   }
 }

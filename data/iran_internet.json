@@ -1,14 +1,15 @@
 {
-  "available": true,
-  "status": "incident",
-  "domestic_routes": 52,
-  "domestic_healthy_percent": 83,
-  "international_routes": 66,
-  "international_healthy_percent": 94,
+  "available": false,
+  "status": "unknown",
+  "domestic_routes": null,
+  "domestic_healthy_percent": null,
+  "international_routes": null,
+  "international_healthy_percent": null,
   "active_incidents": null,
   "last_measured_irst": null,
   "source": "Covered.ir",
   "source_url": "https://covered.ir/en",
   "scope_note": "Covered.ir reflects only the locations and routes it monitors, not every user's experience in Iran.",
-  "fetched_at": "2026-11-28T08:01:41Z"
+  "fetched_at": "2026-11-28T16:57:59Z",
+  "error": "Covered.ir response did not contain the expected status summary."
 }
