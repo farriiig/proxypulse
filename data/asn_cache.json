@@ -2251,7 +2251,7 @@
     "org": "Oracle Public Cloud",
     "isp": "Oracle Corporation",
     "country_code": "KR",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T21:50:24Z"
   },
   "167.17.68.89": {
     "asn": 63023,
@@ -6563,7 +6563,7 @@
     "org": "Private Customer",
     "isp": "GTHost",
     "country_code": "IT",
-    "fetched_at": "2026-10-20T22:23:25Z"
+    "fetched_at": "2026-11-29T21:50:24Z"
   },
   "104.28.152.160": {
     "asn": 13335,
@@ -11870,5 +11870,89 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
     "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "177.3.221.248": {
+    "asn": 219337,
+    "org": "play2go.cloud - Cheap and reliable hosting",
+    "isp": "PLAY2GO - FZCO",
+    "country_code": "DE",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "150.241.75.175": {
+    "asn": 207957,
+    "org": "SERV.HOST GROUP LTD",
+    "isp": "SERV.HOST GROUP LTD",
+    "country_code": "DE",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "195.123.245.241": {
+    "asn": 204957,
+    "org": "Green Floid LLC",
+    "isp": "ROUTE 95 LLC",
+    "country_code": "CZ",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "210.0.244.192": {
+    "asn": 9304,
+    "org": "HGC Global Communications Limited",
+    "isp": "HGC Global Communications Limited",
+    "country_code": "HK",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "217.160.104.232": {
+    "asn": 8560,
+    "org": "IONOS SE",
+    "isp": "IONOS SE",
+    "country_code": "DE",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "2.27.122.255": {
+    "asn": 206134,
+    "org": "NEKOBYTE INTERNATIONAL LIMITED",
+    "isp": "NEKOBYTE INTERNATIONAL LIMITED",
+    "country_code": "FI",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "108.181.71.5": {
+    "asn": 40676,
+    "org": "Profuse Solutions INC - PhotonVPS",
+    "isp": "Psychz Networks",
+    "country_code": "ES",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "47.74.40.243": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "47.74.40.77": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "8.216.18.167": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "8.216.19.169": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T21:50:24Z"
+  },
+  "2a0e:d600:0:2e5::2": {
+    "asn": 215730,
+    "org": "H2NEXUS LTD",
+    "isp": "H2NEXUS CLOUD SERVICES - FZCO",
+    "country_code": "PL",
+    "fetched_at": "2026-11-29T21:50:24Z"
   }
 }

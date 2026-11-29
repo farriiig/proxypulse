@@ -1,1 +1,1 @@
-vless://db906786-8c49-4b17-9182-cea680ef954d@krd.80782636.xyz:443?security=tls&fp=chrome&sni=krd.80782636.xyz&type=ws&headerType=none&host=krd.80782636.xyz&path=/kw7x2mq9#🇰🇷
+vmess://eyJhZGQiOiAiMTQwLjIzOC4yLjI1MCIsICJhaWQiOiAiMCIsICJpZCI6ICI0MWE3MDg5YS0wNDBiLTQ1MzgtOGI4ZC0wMTA5MDI0MDViZGUiLCAibmV0IjogInRjcCIsICJwb3J0IjogNDQzLCAicHMiOiAi8J+HsPCfh7cgNzQgLSBLUiAtIFZNZXNzIC0gNDQzIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogInYyZ28gfCDwn4ew8J+HtyBLUiB8IFZNRVNTIHwgNzEifQ==
