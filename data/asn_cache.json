@@ -711,7 +711,7 @@
     "org": "WIIT AG",
     "isp": "WIIT AG",
     "country_code": "DE",
-    "fetched_at": "2026-10-27T19:29:12Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "185.226.172.8": {
     "asn": 136258,
@@ -753,7 +753,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-27T23:50:41Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "193.29.139.212": {
     "asn": 47172,
@@ -767,7 +767,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "193.29.139.152": {
     "asn": 47172,
@@ -1320,7 +1320,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "57.129.132.223": {
     "asn": 16276,
@@ -7011,7 +7011,7 @@
     "org": "Private Customer",
     "isp": "GTHost",
     "country_code": "IT",
-    "fetched_at": "2026-10-26T15:17:07Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "2a0b:4141:820:286::2": {
     "asn": 213887,
@@ -7354,14 +7354,14 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GLOBALTELEHOST Corp.",
     "country_code": "CA",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "23.162.200.198": {
     "asn": 62563,
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GLOBALTELEHOST Corp.",
     "country_code": "CA",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T03:48:14Z"
   },
   "149.88.23.202": {
     "asn": 212238,
@@ -11772,5 +11772,19 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "SG",
     "fetched_at": "2026-11-28T22:51:25Z"
+  },
+  "195.123.226.21": {
+    "asn": 59729,
+    "org": "Green Floid LLC",
+    "isp": "ROUTE 95 LLC",
+    "country_code": "BG",
+    "fetched_at": "2026-11-29T03:48:14Z"
+  },
+  "8.216.17.19": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T03:48:14Z"
   }
 }
