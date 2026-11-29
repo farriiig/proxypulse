@@ -1019,7 +1019,7 @@
     "org": "Brainstorm Network, INC",
     "isp": "BrainStorm Network, Inc",
     "country_code": "GB",
-    "fetched_at": "2026-10-27T23:50:41Z"
+    "fetched_at": "2026-11-29T13:32:21Z"
   },
   "79.127.200.172": {
     "asn": 60068,
@@ -1215,7 +1215,7 @@
     "org": "OVH Hosting, Inc.",
     "isp": "OVH SAS",
     "country_code": "CA",
-    "fetched_at": "2026-10-30T13:09:46Z"
+    "fetched_at": "2026-11-29T13:32:21Z"
   },
   "15.204.247.124": {
     "asn": 16276,
@@ -2587,7 +2587,7 @@
     "org": "Vapeline Technology",
     "isp": "Zenixcloud Inc",
     "country_code": "US",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T13:32:21Z"
   },
   "205.185.126.59": {
     "asn": 53667,
@@ -7368,7 +7368,7 @@
     "org": "Datacamp Limited",
     "isp": "Datacamp Limited",
     "country_code": "SG",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-11-29T13:32:21Z"
   },
   "143.246.41.114": {
     "asn": 219095,
@@ -11786,5 +11786,89 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
     "fetched_at": "2026-11-29T03:48:14Z"
+  },
+  "80.79.120.171": {
+    "asn": 34702,
+    "org": "Aktsiaselts WaveCom",
+    "isp": "Aktsiaselts WaveCom",
+    "country_code": "EE",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "45.194.66.177": {
+    "asn": 197574,
+    "org": "ExpressHost LTD",
+    "isp": "ExpressHost Ltd",
+    "country_code": "PL",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "172.233.27.145": {
+    "asn": 63949,
+    "org": "Linode",
+    "isp": "Akamai Technologies, Inc.",
+    "country_code": "BR",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "2a14:a087:3:11::2": {
+    "asn": 198883,
+    "org": "ASDhere Ltd.",
+    "isp": "Tabunscic Anatoli",
+    "country_code": "DE",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "2a01:4f9:c014:9d32::1": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "FI",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "144.31.119.115": {
+    "asn": 213520,
+    "org": "Senko Digital LLC",
+    "isp": "Senko Digital LLC",
+    "country_code": "FI",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "38.59.243.225": {
+    "asn": 41378,
+    "org": "HK CEDOC LIMITED",
+    "isp": "Kirino LLC",
+    "country_code": "US",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "217.60.100.210": {
+    "asn": 197666,
+    "org": "STENCLOUD",
+    "isp": "STENCLOUD LLC",
+    "country_code": "EE",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "43.164.191.170": {
+    "asn": 132203,
+    "org": "16 COLLYER QUAY 18-29 INCOME AT RAFFLES",
+    "isp": "Shenzhen Tencent Computer Systems Company Limited",
+    "country_code": "KR",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "8.211.129.80": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "8.216.15.46": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T13:32:21Z"
+  },
+  "8.216.3.160": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-11-29T13:32:21Z"
   }
 }
