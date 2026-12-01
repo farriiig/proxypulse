@@ -1,4 +1,3 @@
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.166:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=usr-6b09ce88-api-v3.alcors.net#🇰🇿
 vless://e307f400-d65e-4afd-bfe2-9a54deca5678@2.27.122.255:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=sun9-37.userapi.com&fp=chrome&pbk=Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg&sid=d52d3ecf49447c2a#🇫🇮
-hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud#🇬🇧
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ms-38.ecom-ai-solutions.com:443?security=reality&encryption=none&pbk=nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=assets-ms-38.ecom-ai-solutions.com&sid=7ad73ab960ab7556#🇷🇺
+vless://17ead557-8407-42ae-b9a1-f11a869f99c6@89.167.2.185:993?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ifi1.modemjibi.com.#🇫🇮
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCSHhEbjhaNjd6dWFvUXNqSHFTQU1RUXM4RHoxQ0dxSg@85.155.226.232:33#🇳🇱
