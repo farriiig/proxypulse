@@ -1,2 +1,0 @@
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@154.9.227.100:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=chrome&type=ws&path=/cdn-cgi/ws&host=uk1.connectsuite.org#🇺🇸
-vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.11:443?security=reality&type=raw&sni=smart-api02.burevestnik.io&fp=chrome&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&encryption=none#🇷🇺
