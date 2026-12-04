@@ -1229,7 +1229,7 @@
     "org": "Scaleway SAS",
     "isp": "Scaleway SAS",
     "country_code": "FR",
-    "fetched_at": "2026-10-29T19:02:10Z"
+    "fetched_at": "2026-12-04T15:02:27Z"
   },
   "64.188.98.254": {
     "asn": 207957,
@@ -3693,7 +3693,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-03T06:59:03Z"
+    "fetched_at": "2026-12-04T15:02:27Z"
   },
   "20.238.125.195": {
     "asn": 8075,
@@ -12423,5 +12423,26 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
     "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "204.168.184.38": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "FI",
+    "fetched_at": "2026-12-04T15:02:27Z"
+  },
+  "79.127.184.75": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "CH",
+    "fetched_at": "2026-12-04T15:02:27Z"
+  },
+  "204.28.128.31": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-04T15:02:27Z"
   }
 }
