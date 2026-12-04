@@ -3973,7 +3973,7 @@
     "org": "Internet Utilities NA LLC",
     "isp": "Latitude.sh",
     "country_code": "JP",
-    "fetched_at": "2026-10-04T21:37:38Z"
+    "fetched_at": "2026-12-04T22:36:13Z"
   },
   "129.146.143.80": {
     "asn": 31898,
@@ -4558,10 +4558,10 @@
   },
   "165.231.104.234": {
     "asn": 58065,
-    "org": "SA",
+    "org": "CDN",
     "isp": "Orion Network Limited",
     "country_code": "NL",
-    "fetched_at": "2026-10-07T01:38:49Z"
+    "fetched_at": "2026-12-04T22:36:13Z"
   },
   "91.208.92.210": {
     "asn": 212027,
@@ -7410,7 +7410,7 @@
     "org": "Oracle Corporation",
     "isp": "Oracle Corporation",
     "country_code": "US",
-    "fetched_at": "2026-10-30T05:59:57Z"
+    "fetched_at": "2026-12-04T22:36:13Z"
   },
   "216.152.155.158": {
     "asn": 63023,
@@ -7480,7 +7480,7 @@
     "org": "Hetzner Online GmbH",
     "isp": "Hetzner Online GmbH",
     "country_code": "DE",
-    "fetched_at": "2026-10-30T23:02:22Z"
+    "fetched_at": "2026-12-04T22:36:13Z"
   },
   "201.10.91.207": {
     "asn": 219095,
@@ -12444,5 +12444,61 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-04T15:02:27Z"
+  },
+  "192.255.149.219": {
+    "asn": 36352,
+    "org": "HostPapa",
+    "isp": "HostPapa",
+    "country_code": "US",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "82.47.22.205": {
+    "asn": 207083,
+    "org": "HostSlim OU",
+    "isp": "HOSTSLIM OU",
+    "country_code": "EE",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "54.39.96.233": {
+    "asn": 16276,
+    "org": "OVH Hosting, Inc.",
+    "isp": "OVH SAS",
+    "country_code": "CA",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "47.91.29.60": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "8.216.0.168": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "8.216.18.170": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "198.244.201.129": {
+    "asn": 16276,
+    "org": "OVH SAS",
+    "isp": "OVH SAS",
+    "country_code": "GB",
+    "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "178.105.180.142": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-04T22:36:13Z"
   }
 }
