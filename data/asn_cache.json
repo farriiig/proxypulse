@@ -935,7 +935,7 @@
     "org": "DigitalOcean, LLC",
     "isp": "DigitalOcean, LLC",
     "country_code": "US",
-    "fetched_at": "2026-11-02T23:55:53Z"
+    "fetched_at": "2026-12-04T06:06:11Z"
   },
   "185.191.118.73": {
     "asn": 213896,
@@ -1040,7 +1040,7 @@
     "org": "OVH Hosting, Inc.",
     "isp": "OVH SAS",
     "country_code": "CA",
-    "fetched_at": "2026-10-28T13:11:25Z"
+    "fetched_at": "2026-12-04T06:06:11Z"
   },
   "57.131.48.45": {
     "asn": 16276,
@@ -7270,7 +7270,7 @@
     "org": "Shiodome Sumitomo Blog 1-9-2 TOKYO",
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
-    "fetched_at": "2026-10-28T23:19:00Z"
+    "fetched_at": "2026-12-04T06:06:11Z"
   },
   "185.229.190.95": {
     "asn": 60068,
@@ -8019,7 +8019,7 @@
     "org": "Green Floid LLC",
     "isp": "ROUTE 95 LLC",
     "country_code": "IT",
-    "fetched_at": "2026-11-01T19:46:35Z"
+    "fetched_at": "2026-12-04T06:06:11Z"
   },
   "46.8.125.64": {
     "asn": 197703,
@@ -8166,7 +8166,7 @@
     "org": "Lite Info LLC",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-02T17:13:16Z"
+    "fetched_at": "2026-12-04T06:06:12Z"
   },
   "167.179.108.225": {
     "asn": 20473,
@@ -12367,5 +12367,61 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-02T04:40:05Z"
+  },
+  "146.70.85.170": {
+    "asn": 9009,
+    "org": "M247 LTD Warsaw",
+    "isp": "M247 Europe SRL",
+    "country_code": "PL",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "89.105.199.249": {
+    "asn": 24875,
+    "org": "NovoServe B.V.",
+    "isp": "NovoServe B.V.",
+    "country_code": "NL",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "151.245.106.49": {
+    "asn": 155029,
+    "org": "HostHatch",
+    "isp": "HostHatch LLC",
+    "country_code": "KR",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "23.94.78.254": {
+    "asn": 36352,
+    "org": "RackNerd LLC",
+    "isp": "HostPapa",
+    "country_code": "US",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "209.33.171.73": {
+    "asn": 63150,
+    "org": "BAGE CLOUD LLC",
+    "isp": "BAGE CLOUD LLC",
+    "country_code": "JP",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "31.56.7.237": {
+    "asn": 214677,
+    "org": "Matteo Martelloni trading as DELUXHOST",
+    "isp": "Matteo Martelloni trading as DELUXHOST",
+    "country_code": "DE",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "47.74.18.249": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-04T06:06:11Z"
+  },
+  "8.209.245.25": {
+    "asn": 45102,
+    "org": "Shiodome Sumitomo Blog 1-9-2 TOKYO",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-04T06:06:11Z"
   }
 }
