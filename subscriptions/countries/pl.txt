@@ -1,0 +1,1 @@
+vless://31d62843-5a20-4a27-8555-914f643f7773@87.239.135.46:443?flow=xtls-rprx-vision&security=tls&sni=pl2.xt-game.top&alpn=h2,http/1.1&fp=firefox#🇩🇪

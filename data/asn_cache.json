@@ -12570,5 +12570,89 @@
     "isp": "Akamai Technologies, Inc.",
     "country_code": "US",
     "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "87.239.135.23": {
+    "asn": 214639,
+    "org": "TAKEHOST.BIZ",
+    "isp": "TAKEHOST OU",
+    "country_code": "PL",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "89.208.222.232": {
+    "asn": 47764,
+    "org": "VK Cloud Solutions",
+    "isp": "LLC VK",
+    "country_code": "RU",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "2a05:b40:0:816::2": {
+    "asn": 57043,
+    "org": "HOSTKEY B.V.",
+    "isp": "HOSTKEY B.V.",
+    "country_code": "NL",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "155.181.43.62": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "CL",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "165.231.193.34": {
+    "asn": 58065,
+    "org": "CDN",
+    "isp": "Orion Network Limited",
+    "country_code": "EE",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "217.60.147.54": {
+    "asn": 209693,
+    "org": "1Cent Host",
+    "isp": "OC NETWORKS LIMITED",
+    "country_code": "FI",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "51.77.217.70": {
+    "asn": 16276,
+    "org": "OVH SAS",
+    "isp": "OVH SAS",
+    "country_code": "FR",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "217.160.34.44": {
+    "asn": 8560,
+    "org": "IONOS SE",
+    "isp": "IONOS SE",
+    "country_code": "DE",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "2607:5300:205:200::8aeb": {
+    "asn": 16276,
+    "org": "OVH Hosting, Inc.",
+    "isp": "OVH SAS",
+    "country_code": "CA",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "69.10.44.154": {
+    "asn": 19318,
+    "org": "Interserver, Inc",
+    "isp": "Interserver, Inc",
+    "country_code": "US",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "2001:41d0:800:3fd7::": {
+    "asn": 16276,
+    "org": "OVH SAS",
+    "isp": "OVH SAS",
+    "country_code": "GB",
+    "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "66.212.28.12": {
+    "asn": 36352,
+    "org": "HostPapa",
+    "isp": "HostPapa",
+    "country_code": "US",
+    "fetched_at": "2026-12-05T14:29:47Z"
   }
 }
