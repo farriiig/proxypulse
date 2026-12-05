@@ -8362,7 +8362,7 @@
     "org": "OVH US LLC",
     "isp": "OVH SAS",
     "country_code": "US",
-    "fetched_at": "2026-11-05T00:25:49Z"
+    "fetched_at": "2026-12-05T04:28:30Z"
   },
   "129.154.61.196": {
     "asn": 31898,
@@ -12500,5 +12500,75 @@
     "isp": "Hetzner Online GmbH",
     "country_code": "DE",
     "fetched_at": "2026-12-04T22:36:13Z"
+  },
+  "149.88.106.72": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "SG",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "144.31.125.60": {
+    "asn": 215730,
+    "org": "H2.NEXUS Frankfurt Network",
+    "isp": "H2NEXUS CLOUD SERVICES - FZCO",
+    "country_code": "DE",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "31.76.35.90": {
+    "asn": 197462,
+    "org": "UPHOST SOLUTIONS LIMITED",
+    "isp": "UPHOST SOLUTIONS LIMITED",
+    "country_code": "DE",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "198.46.171.187": {
+    "asn": 36352,
+    "org": "DR SOFT SRL",
+    "isp": "HostPapa",
+    "country_code": "US",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "47.245.54.15": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "8.211.130.59": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "8.216.16.102": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "64.181.219.110": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "US",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "195.133.135.238": {
+    "asn": 18106,
+    "org": "Viewqwest Pte Ltd",
+    "isp": "Viewqwest Pte Ltd",
+    "country_code": "SG",
+    "fetched_at": "2026-12-05T04:28:30Z"
+  },
+  "2600:3c0a::2000:1fff:fe73:ecda": {
+    "asn": 63949,
+    "org": "Linode",
+    "isp": "Akamai Technologies, Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-05T04:28:30Z"
   }
 }
