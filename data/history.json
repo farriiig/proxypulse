@@ -1,14 +1,5 @@
 [
   {
-    "at": "2026-10-17T20:43:15Z",
-    "online": 129,
-    "avg_latency_ms": 110.5,
-    "verified": 57,
-    "tunnel_success_rate": 44.2,
-    "survival_score": 100.0,
-    "countries": 9
-  },
-  {
     "at": "2026-10-17T23:12:09Z",
     "online": 149,
     "avg_latency_ms": 117.6,
@@ -1510,5 +1501,14 @@
     "tunnel_success_rate": 88.0,
     "survival_score": 77.5,
     "countries": 16
+  },
+  {
+    "at": "2026-12-05T22:22:27Z",
+    "online": 365,
+    "avg_latency_ms": 100.8,
+    "verified": 171,
+    "tunnel_success_rate": 85.5,
+    "survival_score": 81.3,
+    "countries": 15
   }
 ]

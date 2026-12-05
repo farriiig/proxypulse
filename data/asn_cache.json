@@ -3756,7 +3756,7 @@
     "org": "Oracle Corporation",
     "isp": "Oracle Corporation",
     "country_code": "US",
-    "fetched_at": "2026-11-05T00:25:49Z"
+    "fetched_at": "2026-12-05T22:22:55Z"
   },
   "2a02:7b40:3e4d:9e01::1": {
     "asn": 212531,
@@ -6710,7 +6710,7 @@
     "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
     "isp": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
     "country_code": "AL",
-    "fetched_at": "2026-10-21T22:27:17Z"
+    "fetched_at": "2026-12-05T22:22:55Z"
   },
   "46.17.44.216": {
     "asn": 51659,
@@ -7144,7 +7144,7 @@
     "org": "Lite Info LLC",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-10-28T05:54:34Z"
+    "fetched_at": "2026-12-05T22:22:55Z"
   },
   "193.160.140.159": {
     "asn": 218568,
@@ -8404,7 +8404,7 @@
     "org": "OVH SAS",
     "isp": "OVH SAS",
     "country_code": "FR",
-    "fetched_at": "2026-11-05T16:32:40Z"
+    "fetched_at": "2026-12-05T22:22:55Z"
   },
   "49.51.39.148": {
     "asn": 132203,
@@ -12654,5 +12654,61 @@
     "isp": "HostPapa",
     "country_code": "US",
     "fetched_at": "2026-12-05T14:29:47Z"
+  },
+  "2001:41d0:305:2100::1:3982": {
+    "asn": 16276,
+    "org": "OVH SAS",
+    "isp": "OVH SAS",
+    "country_code": "FR",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "191.101.44.113": {
+    "asn": 40676,
+    "org": "Private Customer",
+    "isp": "Psychz Networks",
+    "country_code": "US",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "2a0e:97c0:3f6::3b0": {
+    "asn": 205548,
+    "org": "ZOUTER CH",
+    "isp": "ZOUTER LIMITED",
+    "country_code": "CH",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "45.145.56.78": {
+    "asn": 198883,
+    "org": "ASDhere Ltd.",
+    "isp": "Tabunscic Anatoli",
+    "country_code": "DE",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "217.160.33.181": {
+    "asn": 8560,
+    "org": "IONOS SE",
+    "isp": "IONOS SE",
+    "country_code": "DE",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "192.142.23.45": {
+    "asn": 198077,
+    "org": "L.L.C.-FZ",
+    "isp": "Need, L.L.C.-FZ",
+    "country_code": "SE",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "47.91.15.111": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "8.216.18.139": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-05T22:22:55Z"
   }
 }
