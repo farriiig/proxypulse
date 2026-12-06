@@ -8369,7 +8369,7 @@
     "org": "Oracle Corporation",
     "isp": "Oracle Corporation",
     "country_code": "KR",
-    "fetched_at": "2026-11-05T00:25:49Z"
+    "fetched_at": "2026-12-06T04:01:44Z"
   },
   "172.86.108.79": {
     "asn": 14956,
@@ -8432,21 +8432,21 @@
     "org": "OVH SAS",
     "isp": "OVH SAS",
     "country_code": "FR",
-    "fetched_at": "2026-11-05T22:42:33Z"
+    "fetched_at": "2026-12-06T04:01:44Z"
   },
   "2001:41d0:306:2839::": {
     "asn": 16276,
     "org": "OVH SAS",
     "isp": "OVH SAS",
     "country_code": "FR",
-    "fetched_at": "2026-11-05T22:42:33Z"
+    "fetched_at": "2026-12-06T04:01:44Z"
   },
   "2001:41d0:24c:9b00::": {
     "asn": 16276,
     "org": "OVH SAS",
     "isp": "OVH SAS",
     "country_code": "FR",
-    "fetched_at": "2026-11-05T22:42:33Z"
+    "fetched_at": "2026-12-06T04:01:44Z"
   },
   "209.38.42.238": {
     "asn": 14061,
@@ -12710,5 +12710,33 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
     "fetched_at": "2026-12-05T22:22:55Z"
+  },
+  "193.168.200.67": {
+    "asn": 205548,
+    "org": "Internet Utilities Europe and Asia Limited",
+    "isp": "ZOUTER LIMITED",
+    "country_code": "DE",
+    "fetched_at": "2026-12-06T04:01:44Z"
+  },
+  "51.89.194.151": {
+    "asn": 16276,
+    "org": "OVH SAS",
+    "isp": "OVH SAS",
+    "country_code": "GB",
+    "fetched_at": "2026-12-06T04:01:44Z"
+  },
+  "31.43.191.65": {
+    "asn": 210848,
+    "org": "FOP Dmytro Nedilskyi",
+    "isp": "Telkom Internet LTD",
+    "country_code": "NL",
+    "fetched_at": "2026-12-06T04:01:44Z"
+  },
+  "8.216.7.248": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-06T04:01:44Z"
   }
 }

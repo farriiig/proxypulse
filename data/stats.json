@@ -1,33 +1,34 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-05T22:22:27Z",
+  "generated_at": "2026-12-06T04:01:16Z",
   "test_level": "TCP pre-check + bounded end-to-end egress validation",
   "egress_test_level": "sing-box tunnel + Cloudflare final IP/country check",
   "source_count": 1,
   "source_ok": 1,
-  "discovered_nodes": 434,
-  "scanned_nodes": 434,
-  "online_nodes": 365,
-  "offline_nodes": 69,
-  "online_rate": 84.1,
-  "avg_score": 88.3,
-  "avg_gaming_score": 81.8,
-  "avg_latency_ms": 100.8,
-  "reality_nodes": 86,
+  "discovered_nodes": 455,
+  "scanned_nodes": 455,
+  "online_nodes": 385,
+  "offline_nodes": 70,
+  "online_rate": 84.6,
+  "avg_score": 85.1,
+  "avg_gaming_score": 76.5,
+  "avg_latency_ms": 140.7,
+  "reality_nodes": 92,
   "protocols": {
-    "hysteria2": 77,
-    "ss": 142,
+    "hysteria2": 78,
+    "ss": 148,
     "trojan": 6,
-    "vless": 101,
-    "vmess": 108
+    "vless": 109,
+    "vmess": 114
   },
   "statuses": {
-    "DEGRADING": 4,
-    "HEALTHY": 244,
-    "NEW": 49,
-    "OFFLINE": 69,
-    "STABLE": 61,
-    "WEAK": 7
+    "DEGRADING": 78,
+    "HEALTHY": 195,
+    "NEW": 21,
+    "OFFLINE": 70,
+    "RECOVERED": 1,
+    "STABLE": 85,
+    "WEAK": 5
   },
   "subscriptions": {
     "recommended": {
@@ -115,7 +116,7 @@
       "qr_path": "subscriptions/qr/gaming.svg"
     },
     "reality": {
-      "count": 86,
+      "count": 92,
       "path": "subscriptions/reality.txt",
       "base64_path": "subscriptions/reality.base64.txt",
       "qr_path": "subscriptions/qr/reality.svg"
@@ -159,31 +160,31 @@
   },
   "country_subscriptions": {
     "us": {
-      "count": 50,
+      "count": 57,
       "path": "subscriptions/countries/us.txt",
       "base64_path": "subscriptions/countries/us.base64.txt",
       "qr_path": "subscriptions/countries/qr/us.svg",
       "code": "US",
-      "asn_count": 15
+      "asn_count": 17
+    },
+    "jp": {
+      "count": 21,
+      "path": "subscriptions/countries/jp.txt",
+      "base64_path": "subscriptions/countries/jp.base64.txt",
+      "qr_path": "subscriptions/countries/qr/jp.svg",
+      "code": "JP",
+      "asn_count": 2
     },
     "de": {
-      "count": 15,
+      "count": 10,
       "path": "subscriptions/countries/de.txt",
       "base64_path": "subscriptions/countries/de.base64.txt",
       "qr_path": "subscriptions/countries/qr/de.svg",
       "code": "DE",
-      "asn_count": 5
-    },
-    "nl": {
-      "count": 13,
-      "path": "subscriptions/countries/nl.txt",
-      "base64_path": "subscriptions/countries/nl.base64.txt",
-      "qr_path": "subscriptions/countries/qr/nl.svg",
-      "code": "NL",
-      "asn_count": 8
+      "asn_count": 3
     },
     "fr": {
-      "count": 12,
+      "count": 10,
       "path": "subscriptions/countries/fr.txt",
       "base64_path": "subscriptions/countries/fr.base64.txt",
       "qr_path": "subscriptions/countries/qr/fr.svg",
@@ -191,108 +192,60 @@
       "asn_count": 2
     },
     "gb": {
-      "count": 6,
+      "count": 9,
       "path": "subscriptions/countries/gb.txt",
       "base64_path": "subscriptions/countries/gb.base64.txt",
       "qr_path": "subscriptions/countries/qr/gb.svg",
       "code": "GB",
       "asn_count": 3
     },
+    "nl": {
+      "count": 8,
+      "path": "subscriptions/countries/nl.txt",
+      "base64_path": "subscriptions/countries/nl.base64.txt",
+      "qr_path": "subscriptions/countries/qr/nl.svg",
+      "code": "NL",
+      "asn_count": 5
+    },
     "ca": {
-      "count": 5,
+      "count": 6,
       "path": "subscriptions/countries/ca.txt",
       "base64_path": "subscriptions/countries/ca.base64.txt",
       "qr_path": "subscriptions/countries/qr/ca.svg",
       "code": "CA",
       "asn_count": 3
     },
-    "ch": {
-      "count": 4,
-      "path": "subscriptions/countries/ch.txt",
-      "base64_path": "subscriptions/countries/ch.base64.txt",
-      "qr_path": "subscriptions/countries/qr/ch.svg",
-      "code": "CH",
-      "asn_count": 3
-    },
-    "jp": {
-      "count": 4,
-      "path": "subscriptions/countries/jp.txt",
-      "base64_path": "subscriptions/countries/jp.base64.txt",
-      "qr_path": "subscriptions/countries/qr/jp.svg",
-      "code": "JP",
-      "asn_count": 3
-    },
-    "br": {
-      "count": 3,
-      "path": "subscriptions/countries/br.txt",
-      "base64_path": "subscriptions/countries/br.base64.txt",
-      "qr_path": "subscriptions/countries/qr/br.svg",
-      "code": "BR",
-      "asn_count": 1
-    },
-    "pl": {
-      "count": 2,
-      "path": "subscriptions/countries/pl.txt",
-      "base64_path": "subscriptions/countries/pl.base64.txt",
-      "qr_path": "subscriptions/countries/qr/pl.svg",
-      "code": "PL",
-      "asn_count": 1
-    },
-    "se": {
-      "count": 2,
-      "path": "subscriptions/countries/se.txt",
-      "base64_path": "subscriptions/countries/se.base64.txt",
-      "qr_path": "subscriptions/countries/qr/se.svg",
-      "code": "SE",
-      "asn_count": 2
-    },
-    "al": {
+    "cl": {
       "count": 1,
-      "path": "subscriptions/countries/al.txt",
-      "base64_path": "subscriptions/countries/al.base64.txt",
-      "qr_path": "subscriptions/countries/qr/al.svg",
-      "code": "AL",
+      "path": "subscriptions/countries/cl.txt",
+      "base64_path": "subscriptions/countries/cl.base64.txt",
+      "qr_path": "subscriptions/countries/qr/cl.svg",
+      "code": "CL",
       "asn_count": 1
     },
-    "at": {
+    "kr": {
       "count": 1,
-      "path": "subscriptions/countries/at.txt",
-      "base64_path": "subscriptions/countries/at.base64.txt",
-      "qr_path": "subscriptions/countries/qr/at.svg",
-      "code": "AT",
-      "asn_count": 1
-    },
-    "bg": {
-      "count": 1,
-      "path": "subscriptions/countries/bg.txt",
-      "base64_path": "subscriptions/countries/bg.base64.txt",
-      "qr_path": "subscriptions/countries/qr/bg.svg",
-      "code": "BG",
-      "asn_count": 1
-    },
-    "ee": {
-      "count": 1,
-      "path": "subscriptions/countries/ee.txt",
-      "base64_path": "subscriptions/countries/ee.base64.txt",
-      "qr_path": "subscriptions/countries/qr/ee.svg",
-      "code": "EE",
+      "path": "subscriptions/countries/kr.txt",
+      "base64_path": "subscriptions/countries/kr.base64.txt",
+      "qr_path": "subscriptions/countries/qr/kr.svg",
+      "code": "KR",
       "asn_count": 1
     }
   },
   "egress_tested_nodes": 200,
-  "egress_verified_nodes": 171,
-  "egress_geolocated_nodes": 171,
-  "egress_success_rate": 85.5,
+  "egress_verified_nodes": 180,
+  "egress_geolocated_nodes": 180,
+  "egress_success_rate": 90.0,
   "egress_failure_reasons": {
-    "TLS_HANDSHAKE": 14,
-    "OTHER": 9,
-    "EGRESS_TIMEOUT": 5,
+    "TLS_HANDSHAKE": 10,
+    "OTHER": 5,
+    "EGRESS_TIMEOUT": 4,
     "CONFIG_UNSUPPORTED": 1
   },
-  "median_survival_score": 81.3,
-  "asn_diversity_count": 37,
-  "asn_enriched_nodes": 171,
-  "egress_country_count": 15,
+  "median_survival_score": 85.0,
+  "asn_diversity_count": 28,
+  "asn_enriched_nodes": 180,
+  "egress_country_count": 9,
   "egress_runtime_available": true,
   "settings": {
     "scan_limit": 800,
