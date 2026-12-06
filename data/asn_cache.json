@@ -683,7 +683,7 @@
     "org": "Contabo GmbH",
     "isp": "Contabo Asia Private Limited",
     "country_code": "JP",
-    "fetched_at": "2026-10-27T19:29:12Z"
+    "fetched_at": "2026-12-06T21:57:41Z"
   },
   "192.3.247.109": {
     "asn": 36352,
@@ -991,7 +991,7 @@
     "org": "Microsoft Corporation",
     "isp": "Microsoft Corporation",
     "country_code": "ZA",
-    "fetched_at": "2026-10-27T23:50:41Z"
+    "fetched_at": "2026-12-06T21:57:41Z"
   },
   "142.4.216.225": {
     "asn": 16276,
@@ -1061,7 +1061,7 @@
     "org": "Scaleway SAS",
     "isp": "Scaleway SAS",
     "country_code": "FR",
-    "fetched_at": "2026-10-28T05:54:34Z"
+    "fetched_at": "2026-12-06T21:57:42Z"
   },
   "64.188.98.252": {
     "asn": 207957,
@@ -8425,7 +8425,7 @@
     "org": "Latitude.sh",
     "isp": "Latitude.sh",
     "country_code": "BR",
-    "fetched_at": "2026-11-05T22:42:33Z"
+    "fetched_at": "2026-12-06T21:57:42Z"
   },
   "2001:41d0:24c:9d00::": {
     "asn": 16276,
@@ -8509,7 +8509,7 @@
     "org": "Private Customer",
     "isp": "MULTACOM CORPORATION",
     "country_code": "US",
-    "fetched_at": "2026-11-06T19:32:18Z"
+    "fetched_at": "2026-12-06T21:57:41Z"
   },
   "83.229.15.197": {
     "asn": 199524,
@@ -8523,14 +8523,14 @@
     "org": "Lite Info LLC",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-06T19:32:18Z"
+    "fetched_at": "2026-12-06T21:57:41Z"
   },
   "38.22.17.139": {
     "asn": 63023,
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-06T19:32:18Z"
+    "fetched_at": "2026-12-06T21:57:41Z"
   },
   "185.215.184.84": {
     "asn": 202759,
@@ -12794,5 +12794,89 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "103.246.248.2": {
+    "asn": 25198,
+    "org": "INTERKVM HOST SRL",
+    "isp": "INTERKVM HOST SRL",
+    "country_code": "PL",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "156.226.168.221": {
+    "asn": 61112,
+    "org": "Akile LTD",
+    "isp": "AKILE LTD",
+    "country_code": "HK",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "2407:3640:2359:7498::1": {
+    "asn": 141995,
+    "org": "Contabo Asia Private Limited",
+    "isp": "Contabo Asia Private Limited",
+    "country_code": "SG",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "138.124.65.101": {
+    "asn": 215540,
+    "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "isp": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "country_code": "LT",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "2a02:c207:2379:5166::1": {
+    "asn": 51167,
+    "org": "Contabo GmbH",
+    "isp": "Contabo GmbH",
+    "country_code": "FR",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "2a12:6fc2:8000::1e1": {
+    "asn": 204957,
+    "org": "Green Floid LLC",
+    "isp": "ROUTE 95 LLC",
+    "country_code": "RO",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "163.128.98.104": {
+    "asn": 154562,
+    "org": "CYBERJET PTE LTD",
+    "isp": "Cyberjet PTE LTD",
+    "country_code": "SG",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "2600:3c15::2000:73ff:febd:84bf": {
+    "asn": 63949,
+    "org": "Linode",
+    "isp": "Akamai Technologies, Inc.",
+    "country_code": "SG",
+    "fetched_at": "2026-12-06T21:57:41Z"
+  },
+  "136.176.67.243": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "FR",
+    "fetched_at": "2026-12-06T21:57:42Z"
+  },
+  "217.217.222.229": {
+    "asn": 48266,
+    "org": "Catixs Ltd",
+    "isp": "Catixs Ltd",
+    "country_code": "DE",
+    "fetched_at": "2026-12-06T21:57:42Z"
+  },
+  "47.86.90.31": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - HK",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "HK",
+    "fetched_at": "2026-12-06T21:57:42Z"
+  },
+  "66.163.119.51": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "IT",
+    "fetched_at": "2026-12-06T21:57:42Z"
   }
 }
