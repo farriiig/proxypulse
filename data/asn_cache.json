@@ -2314,7 +2314,7 @@
     "org": "OVH Hosting, Inc.",
     "isp": "OVH SAS",
     "country_code": "CA",
-    "fetched_at": "2026-09-29T02:03:55Z"
+    "fetched_at": "2026-12-06T13:41:17Z"
   },
   "211.174.113.172": {
     "asn": 4766,
@@ -12738,5 +12738,61 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
     "fetched_at": "2026-12-06T04:01:44Z"
+  },
+  "77.216.138.73": {
+    "asn": 51167,
+    "org": "Contabo GmbH",
+    "isp": "Contabo GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "2600:3c18::2000:69ff:fef0:bda3": {
+    "asn": 63949,
+    "org": "Linode",
+    "isp": "Akamai Technologies, Inc.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "184.174.69.147": {
+    "asn": 51852,
+    "org": "Colocation America Corporation",
+    "isp": "Private Layer INC",
+    "country_code": "CH",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "2a05:541:103:d0::1": {
+    "asn": 215540,
+    "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "isp": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "country_code": "DE",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "2603:c021:8024:6200:0:8cf8:daa8:bd93": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "JP",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "2a01:7e01::2000:6bff:fe66:db38": {
+    "asn": 63949,
+    "org": "Linode, LLC",
+    "isp": "Akamai Technologies, Inc.",
+    "country_code": "DE",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "158.51.123.42": {
+    "asn": 62563,
+    "org": "GLOBALTELEHOST Corp.",
+    "isp": "GLOBALTELEHOST Corp.",
+    "country_code": "CA",
+    "fetched_at": "2026-12-06T13:41:17Z"
+  },
+  "169.197.143.11": {
+    "asn": 63023,
+    "org": "GLOBALTELEHOST Corp.",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-06T13:41:17Z"
   }
 }
