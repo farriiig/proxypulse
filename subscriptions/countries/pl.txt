@@ -1,2 +1,0 @@
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#🇸🇪
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?fp=firefox&security=tls&sni=pl.slopworks.co.uk&type=tcp#🇵🇱
