@@ -1,4 +1,2 @@
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#🇵🇱
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#🇸🇪
 vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?fp=firefox&security=tls&sni=pl.slopworks.co.uk&type=tcp#🇵🇱
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#🇸🇪

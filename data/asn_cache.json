@@ -3980,7 +3980,7 @@
     "org": "Oracle Corporation",
     "isp": "Oracle Corporation",
     "country_code": "US",
-    "fetched_at": "2026-11-06T03:29:29Z"
+    "fetched_at": "2026-12-07T03:36:41Z"
   },
   "2.26.27.226": {
     "asn": 213520,
@@ -8068,7 +8068,7 @@
     "org": "Alibaba Cloud - US",
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "US",
-    "fetched_at": "2026-11-01T23:41:39Z"
+    "fetched_at": "2026-12-07T03:36:41Z"
   },
   "2a0b:4141:820:12d6::2": {
     "asn": 213887,
@@ -12878,5 +12878,26 @@
     "isp": "GTHost",
     "country_code": "IT",
     "fetched_at": "2026-12-06T21:57:42Z"
+  },
+  "91.149.236.53": {
+    "asn": 26383,
+    "org": "Baxet Group Inc.",
+    "isp": "Baxet Group Inc.",
+    "country_code": "HK",
+    "fetched_at": "2026-12-07T03:36:41Z"
+  },
+  "8.216.6.19": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-07T03:36:41Z"
+  },
+  "43.173.67.42": {
+    "asn": 132203,
+    "org": "ACEVILLE PTE.LTD.",
+    "isp": "Shenzhen Tencent Computer Systems Company Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-07T03:36:41Z"
   }
 }
