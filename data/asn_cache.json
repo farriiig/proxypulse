@@ -6766,7 +6766,7 @@
     "org": "Lite Info LLC",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-10-22T18:37:57Z"
+    "fetched_at": "2026-12-08T05:09:46Z"
   },
   "95.215.201.142": {
     "asn": 63023,
@@ -8593,7 +8593,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-07T06:12:21Z"
+    "fetched_at": "2026-12-08T05:09:46Z"
   },
   "38.22.17.129": {
     "asn": 63023,
@@ -8614,14 +8614,14 @@
     "org": "GTT Communications Inc.",
     "isp": "Datacamp Limited",
     "country_code": "US",
-    "fetched_at": "2026-11-07T06:12:22Z"
+    "fetched_at": "2026-12-08T05:09:46Z"
   },
   "149.40.57.134": {
     "asn": 212238,
     "org": "Datacamp Limited",
     "isp": "Datacamp Limited",
     "country_code": "US",
-    "fetched_at": "2026-11-07T06:12:22Z"
+    "fetched_at": "2026-12-08T05:09:46Z"
   },
   "2a06:f902:4001:100::8e3a:c9b4": {
     "asn": 8849,
@@ -12934,5 +12934,54 @@
     "isp": "HOSTSLIM OU",
     "country_code": "EE",
     "fetched_at": "2026-12-07T15:41:41Z"
+  },
+  "177.3.209.36": {
+    "asn": 219337,
+    "org": "play2go.cloud - Cheap and reliable hosting",
+    "isp": "PLAY2GO - FZCO",
+    "country_code": "SE",
+    "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "45.61.138.145": {
+    "asn": 399629,
+    "org": "BL Networks GB",
+    "isp": "BL Networks",
+    "country_code": "GB",
+    "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "52.236.66.41": {
+    "asn": 8075,
+    "org": "Microsoft Corporation",
+    "isp": "Microsoft Corporation",
+    "country_code": "IE",
+    "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "2a0a:4cc0:40:6b8:74f5:10ff:fe63:dd32": {
+    "asn": 197540,
+    "org": "netcup GmbH",
+    "isp": "netcup GmbH",
+    "country_code": "NL",
+    "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "138.201.189.65": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "5.222.50.86": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "FI",
+    "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "104.28.197.9": {
+    "asn": 13335,
+    "org": "Cloudflare, Inc.",
+    "isp": "Cloudflare, Inc.",
+    "country_code": "DE",
+    "fetched_at": "2026-12-08T05:09:46Z"
   }
 }
