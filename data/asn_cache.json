@@ -2909,7 +2909,7 @@
     "org": "Microsoft Corporation",
     "isp": "Microsoft Corporation",
     "country_code": "IE",
-    "fetched_at": "2026-09-30T13:52:39Z"
+    "fetched_at": "2026-12-08T16:52:45Z"
   },
   "192.220.21.116": {
     "asn": 2914,
@@ -8586,7 +8586,7 @@
     "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-07T06:12:21Z"
+    "fetched_at": "2026-12-08T16:52:45Z"
   },
   "38.121.43.18": {
     "asn": 63023,
@@ -12983,5 +12983,82 @@
     "isp": "Cloudflare, Inc.",
     "country_code": "DE",
     "fetched_at": "2026-12-08T05:09:46Z"
+  },
+  "192.142.8.35": {
+    "asn": 198077,
+    "org": "L.L.C.-FZ",
+    "isp": "Need, L.L.C.-FZ",
+    "country_code": "NL",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "177.3.219.101": {
+    "asn": 219337,
+    "org": "play2go.cloud - Cheap and reliable hosting",
+    "isp": "PLAY2GO - FZCO",
+    "country_code": "NL",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "154.40.137.87": {
+    "asn": 174,
+    "org": "Cogent Communications, LLC",
+    "isp": "Cogent Communications, LLC",
+    "country_code": "US",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "103.137.215.121": {
+    "asn": 51847,
+    "org": "Nearoute Limited",
+    "isp": "Nearoute Limited",
+    "country_code": "JP",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "152.236.0.23": {
+    "asn": 396356,
+    "org": "Megaport UK Limited",
+    "isp": "Latitude.sh",
+    "country_code": "US",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "178.104.236.189": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "138.124.125.193": {
+    "asn": 41745,
+    "org": "Baykov Ilya Sergeevich",
+    "isp": "Ilia Baikov",
+    "country_code": "GB",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "2a01:e5c0:58ed:5::1": {
+    "asn": 210644,
+    "org": "AEZA GROUP LLC",
+    "isp": "AEZA GROUP LLC",
+    "country_code": "DE",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "8.216.17.86": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "8.216.9.142": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "8.216.9.15": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-08T16:52:45Z"
   }
 }
