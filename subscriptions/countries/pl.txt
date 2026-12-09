@@ -1,1 +1,1 @@
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&type=grpc&security=tls&mode=gun&sni=pl2.omgcloud.ru&fp=chrome#🇸🇪
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?encryption=none&security=tls&sni=pl2.omgcloud.ru&type=grpc#🇸🇪

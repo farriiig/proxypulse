@@ -3686,7 +3686,7 @@
     "org": "Oracle Public Cloud",
     "isp": "Oracle Corporation",
     "country_code": "JP",
-    "fetched_at": "2026-11-03T15:19:00Z"
+    "fetched_at": "2026-12-09T16:59:54Z"
   },
   "169.197.142.22": {
     "asn": 63023,
@@ -8696,9 +8696,9 @@
   "2a12:3200:1003:7::50": {
     "asn": 25198,
     "org": "ZetServers RO",
-    "isp": "Interkvm Host SRL",
+    "isp": "INTERKVM HOST SRL",
     "country_code": "RO",
-    "fetched_at": "2026-11-08T01:30:06Z"
+    "fetched_at": "2026-12-09T16:59:54Z"
   },
   "47.77.218.179": {
     "asn": 45102,
@@ -13137,5 +13137,61 @@
     "isp": "Catixs Ltd",
     "country_code": "US",
     "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "192.142.8.101": {
+    "asn": 198077,
+    "org": "L.L.C.-FZ",
+    "isp": "Need, L.L.C.-FZ",
+    "country_code": "NL",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "186.244.245.117": {
+    "asn": 400619,
+    "org": "Uscloud Inc",
+    "isp": "AROSSCLOUD INC.",
+    "country_code": "US",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "2a09:bac5:4307:1000::198:74": {
+    "asn": 13335,
+    "org": "Cloudflare London, LLC",
+    "isp": "Cloudflare, Inc.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "47.245.32.129": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "47.74.27.11": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "8.209.221.183": {
+    "asn": 45102,
+    "org": "Shiodome Sumitomo Blog 1-9-2 TOKYO",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "217.60.94.247": {
+    "asn": 213915,
+    "org": "GOLD IP L.L.C-FZ",
+    "isp": "HOSTES LTD",
+    "country_code": "DE",
+    "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "62.60.217.179": {
+    "asn": 203273,
+    "org": "NetCrafters OU",
+    "isp": "NetCrafters OU",
+    "country_code": "DE",
+    "fetched_at": "2026-12-09T16:59:54Z"
   }
 }
