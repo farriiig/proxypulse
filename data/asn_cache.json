@@ -8817,7 +8817,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "GB",
-    "fetched_at": "2026-11-09T01:00:04Z"
+    "fetched_at": "2026-12-09T02:44:57Z"
   },
   "89.105.195.157": {
     "asn": 24875,
@@ -13060,5 +13060,82 @@
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "JP",
     "fetched_at": "2026-12-08T16:52:45Z"
+  },
+  "204.1.68.178": {
+    "asn": 2914,
+    "org": "NTT America, Inc.",
+    "isp": "NTT America, Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "2402:d0c0:21:7a0b::1": {
+    "asn": 142036,
+    "org": "Hosteons Pte. Ltd.",
+    "isp": "Hosteons Pte. Ltd.",
+    "country_code": "DE",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "87.199.203.86": {
+    "asn": 216071,
+    "org": "SERVERS TECH FZCO",
+    "isp": "SERVERS TECH FZCO",
+    "country_code": "NL",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "47.245.42.226": {
+    "asn": 45102,
+    "org": "Alibaba Cloud - JP",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "8.209.197.190": {
+    "asn": 45102,
+    "org": "Shiodome Sumitomo Blog 1-9-2 TOKYO",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "8.209.222.150": {
+    "asn": 45102,
+    "org": "Shiodome Sumitomo Blog 1-9-2 TOKYO",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "8.209.236.164": {
+    "asn": 45102,
+    "org": "Shiodome Sumitomo Blog 1-9-2 TOKYO",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "8.211.128.146": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "179.254.186.152": {
+    "asn": 207957,
+    "org": "SERV.HOST GROUP LTD",
+    "isp": "SERV.HOST GROUP LTD",
+    "country_code": "US",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "146.103.102.187": {
+    "asn": 216071,
+    "org": "Amsterdam, Netherlands",
+    "isp": "SERVERS TECH FZCO",
+    "country_code": "NL",
+    "fetched_at": "2026-12-09T02:44:57Z"
+  },
+  "172.87.24.53": {
+    "asn": 48266,
+    "org": "Eightjoy Network LLC",
+    "isp": "Catixs Ltd",
+    "country_code": "US",
+    "fetched_at": "2026-12-09T02:44:57Z"
   }
 }
