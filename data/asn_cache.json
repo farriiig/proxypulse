@@ -617,10 +617,10 @@
   },
   "108.181.70.23": {
     "asn": 40676,
-    "org": "Psychz Networks",
+    "org": "Profuse Solutions INC - PhotonVPS",
     "isp": "Psychz Networks",
     "country_code": "ES",
-    "fetched_at": "2026-09-27T13:08:21Z"
+    "fetched_at": "2026-12-10T20:56:37Z"
   },
   "158.173.20.208": {
     "asn": 212238,
@@ -2300,7 +2300,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-29T23:23:02Z"
+    "fetched_at": "2026-12-10T20:56:37Z"
   },
   "173.244.56.6": {
     "asn": 137409,
@@ -13284,5 +13284,96 @@
     "isp": "Cogent Communications, LLC",
     "country_code": "US",
     "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "9.247.54.189": {
+    "asn": 219095,
+    "org": "ASTRA-NETWORKS-LTD",
+    "isp": "ASTRA NETWORKS LTD",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "31.59.169.173": {
+    "asn": 213915,
+    "org": "GOLD IP L.L.C-FZ",
+    "isp": "HOSTES LTD",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "151.241.173.122": {
+    "asn": 199058,
+    "org": "SERVA ONE LTD",
+    "isp": "SERVA ONE LTD",
+    "country_code": "DE",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "82.139.231.38": {
+    "asn": 218736,
+    "org": "H1CLOUD LTD",
+    "isp": "H1CLOUD LTD",
+    "country_code": "PL",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "89.35.14.41": {
+    "asn": 8926,
+    "org": "DIGITAL NETWORK S.R.L.",
+    "isp": "Moldtelecom SA",
+    "country_code": "MD",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "5.145.176.92": {
+    "asn": 57043,
+    "org": "Vault Dweller OU",
+    "isp": "HOSTKEY B.V.",
+    "country_code": "GB",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "147.45.217.18": {
+    "asn": 215540,
+    "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "isp": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "country_code": "LT",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "38.76.150.25": {
+    "asn": 979,
+    "org": "NetLab",
+    "isp": "NetLab Global",
+    "country_code": "US",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "142.111.17.243": {
+    "asn": 7488,
+    "org": "Private Customer",
+    "isp": "CNServer LLC",
+    "country_code": "US",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "108.181.59.57": {
+    "asn": 40676,
+    "org": "Profuse Solutions INC - PhotonVPS",
+    "isp": "Psychz Networks",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "85.209.129.5": {
+    "asn": 218731,
+    "org": "Andris Jakovlevs",
+    "isp": "Andris Jakovlevs",
+    "country_code": "FI",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "154.9.249.77": {
+    "asn": 979,
+    "org": "NetLab",
+    "isp": "NetLab Global",
+    "country_code": "US",
+    "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "170.239.86.176": {
+    "asn": 52368,
+    "org": "ZAM LTDA.",
+    "isp": "ZAM LTDA.",
+    "country_code": "CL",
+    "fetched_at": "2026-12-10T20:56:37Z"
   }
 }
