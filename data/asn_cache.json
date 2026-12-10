@@ -256,7 +256,7 @@
     "org": "Oracle Corporation",
     "isp": "Oracle Corporation",
     "country_code": "NL",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "137.74.16.237": {
     "asn": 16276,
@@ -564,7 +564,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-10-28T23:19:00Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "193.29.139.193": {
     "asn": 47172,
@@ -3448,7 +3448,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-11-02T17:13:16Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "77.72.85.247": {
     "asn": 62005,
@@ -4764,7 +4764,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-11-07T18:06:54Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "2001:1600:13:101::1964": {
     "asn": 29222,
@@ -8866,7 +8866,7 @@
     "org": "Scaleway - Amsterdam, Netherlands",
     "isp": "Scaleway SAS",
     "country_code": "NL",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "193.124.17.190": {
     "asn": 57043,
@@ -8894,14 +8894,14 @@
     "org": "Alibaba Cloud - US",
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "US",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "83.147.18.3": {
     "asn": 215311,
     "org": "REGXA LLC",
     "isp": "Regxa Company for Information Technology Ltd",
     "country_code": "GB",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "72.35.246.39": {
     "asn": 213459,
@@ -8971,7 +8971,7 @@
     "org": "Datacamp Limited",
     "isp": "Datacamp Limited",
     "country_code": "AT",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-10T06:57:40Z"
   },
   "47.250.135.244": {
     "asn": 45102,
@@ -13193,5 +13193,96 @@
     "isp": "NetCrafters OU",
     "country_code": "DE",
     "fetched_at": "2026-12-09T16:59:54Z"
+  },
+  "164.37.206.114": {
+    "asn": 219095,
+    "org": "ASTRA NETWORKS LTD",
+    "isp": "ASTRA NETWORKS LTD",
+    "country_code": "EE",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "192.142.8.99": {
+    "asn": 198077,
+    "org": "L.L.C.-FZ",
+    "isp": "Need, L.L.C.-FZ",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "192.142.8.49": {
+    "asn": 198077,
+    "org": "L.L.C.-FZ",
+    "isp": "Need, L.L.C.-FZ",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "91.108.189.10": {
+    "asn": 56971,
+    "org": "Jurgita Jurgaitiene trading as LOCOTORPI",
+    "isp": "CGI GLOBAL LIMITED",
+    "country_code": "LV",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "144.31.130.143": {
+    "asn": 215730,
+    "org": "H2.NEXUS Frankfurt Network",
+    "isp": "H2NEXUS CLOUD SERVICES - FZCO",
+    "country_code": "AE",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "216.57.105.110": {
+    "asn": 210976,
+    "org": "Timeweb, LLP",
+    "isp": "Timeweb, LLP",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "62.93.166.155": {
+    "asn": 212238,
+    "org": "GTT Communications Inc.",
+    "isp": "Datacamp Limited",
+    "country_code": "SE",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "2a09:bac1:5500:18::3e3:16": {
+    "asn": 13335,
+    "org": "Cloudflare London, LLC",
+    "isp": "Cloudflare, Inc.",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "109.107.177.68": {
+    "asn": 216071,
+    "org": "Amsterdam, Netherlands",
+    "isp": "SERVERS TECH FZCO",
+    "country_code": "NL",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "191.44.108.172": {
+    "asn": 198550,
+    "org": "Datagio Systems Ltd.",
+    "isp": "NODE HOST LIMITED",
+    "country_code": "DE",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "8.216.4.146": {
+    "asn": 45102,
+    "org": "Alibaba Cloud Singapore Private Limited",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "JP",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "151.115.101.141": {
+    "asn": 12876,
+    "org": "Warsaw, Poland",
+    "isp": "Scaleway SAS",
+    "country_code": "PL",
+    "fetched_at": "2026-12-10T06:57:40Z"
+  },
+  "38.84.201.53": {
+    "asn": 174,
+    "org": "NetLab",
+    "isp": "Cogent Communications, LLC",
+    "country_code": "US",
+    "fetched_at": "2026-12-10T06:57:40Z"
   }
 }
