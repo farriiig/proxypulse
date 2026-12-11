@@ -5457,7 +5457,7 @@
     "org": "OVH SAS",
     "isp": "OVH SAS",
     "country_code": "DE",
-    "fetched_at": "2026-10-13T17:39:48Z"
+    "fetched_at": "2026-12-11T00:20:51Z"
   },
   "2.56.125.148": {
     "asn": 203273,
@@ -9097,7 +9097,7 @@
     "org": "Green Floid LLC",
     "isp": "ROUTE 95 LLC",
     "country_code": "US",
-    "fetched_at": "2026-11-10T23:30:28Z"
+    "fetched_at": "2026-12-11T00:20:51Z"
   },
   "23.254.194.136": {
     "asn": 36352,
@@ -13375,5 +13375,26 @@
     "isp": "ZAM LTDA.",
     "country_code": "CL",
     "fetched_at": "2026-12-10T20:56:37Z"
+  },
+  "31.77.131.6": {
+    "asn": 215439,
+    "org": "play2go.cloud - Cheap and reliable hosting",
+    "isp": "PLAY2GO INTERNATIONAL LIMITED",
+    "country_code": "NL",
+    "fetched_at": "2026-12-11T00:20:51Z"
+  },
+  "2a01:4f8:c010:24b7::1": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-11T00:20:51Z"
+  },
+  "182.255.94.9": {
+    "asn": 35916,
+    "org": "5G NETWORK OPERATIONS PTY LTD",
+    "isp": "MULTACOM CORPORATION",
+    "country_code": "US",
+    "fetched_at": "2026-12-11T00:20:51Z"
   }
 }
