@@ -4687,7 +4687,7 @@
     "org": "Greenhost BV",
     "isp": "Greenhost BV",
     "country_code": "NL",
-    "fetched_at": "2026-11-11T22:46:54Z"
+    "fetched_at": "2026-12-12T08:50:28Z"
   },
   "193.29.139.166": {
     "asn": 47172,
@@ -9251,7 +9251,7 @@
     "org": "GTT Communications Inc.",
     "isp": "Datacamp Limited",
     "country_code": "SE",
-    "fetched_at": "2026-11-12T03:54:22Z"
+    "fetched_at": "2026-12-12T08:50:28Z"
   },
   "176.65.136.38": {
     "asn": 198584,
@@ -13501,5 +13501,47 @@
     "isp": "Contabo Asia Private Limited",
     "country_code": "SG",
     "fetched_at": "2026-12-11T16:32:25Z"
+  },
+  "45.137.203.226": {
+    "asn": 49581,
+    "org": "Ferdinand Zink trading as Tube-Hosting",
+    "isp": "Ferdinand Zink trading as Tube-Hosting",
+    "country_code": "NL",
+    "fetched_at": "2026-12-12T08:50:28Z"
+  },
+  "149.88.27.43": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "CH",
+    "fetched_at": "2026-12-12T08:50:28Z"
+  },
+  "23.175.24.78": {
+    "asn": 53808,
+    "org": "MoeDove",
+    "isp": "MoeDove",
+    "country_code": "JP",
+    "fetched_at": "2026-12-12T08:50:28Z"
+  },
+  "77.221.159.54": {
+    "asn": 210644,
+    "org": "AEZA GROUP LLC",
+    "isp": "AEZA GROUP LLC",
+    "country_code": "FI",
+    "fetched_at": "2026-12-12T08:50:28Z"
+  },
+  "107.172.3.234": {
+    "asn": 36352,
+    "org": "RackNerd LLC",
+    "isp": "HostPapa",
+    "country_code": "US",
+    "fetched_at": "2026-12-12T08:50:28Z"
+  },
+  "13.140.68.94": {
+    "asn": 141995,
+    "org": "Contabo GmbH",
+    "isp": "Contabo Asia Private Limited",
+    "country_code": "SG",
+    "fetched_at": "2026-12-12T08:50:28Z"
   }
 }

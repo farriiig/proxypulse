@@ -1,3 +1,0 @@
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#🇺🇸
-trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#🇭🇰
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#🇭🇰
