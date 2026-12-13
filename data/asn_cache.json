@@ -8852,7 +8852,7 @@
     "org": "Green Floid LLC",
     "isp": "ROUTE 95 LLC",
     "country_code": "US",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-13T01:18:34Z"
   },
   "51.158.206.19": {
     "asn": 12876,
@@ -9286,7 +9286,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-12T20:55:27Z"
+    "fetched_at": "2026-12-13T01:18:34Z"
   },
   "216.152.155.54": {
     "asn": 63023,
@@ -13543,5 +13543,75 @@
     "isp": "Contabo Asia Private Limited",
     "country_code": "SG",
     "fetched_at": "2026-12-12T08:50:28Z"
+  },
+  "168.158.71.111": {
+    "asn": 20012,
+    "org": "Interworks Networking Services",
+    "isp": "Interworks Networking Services",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "38.125.120.177": {
+    "asn": 174,
+    "org": "Cogent Communications, LLC",
+    "isp": "Cogent Communications, LLC",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "82.47.130.204": {
+    "asn": 57043,
+    "org": "Private Customer",
+    "isp": "HOSTKEY B.V.",
+    "country_code": "DE",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "199.195.254.136": {
+    "asn": 53667,
+    "org": "FranTech Solutions",
+    "isp": "FranTech Solutions",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "50.7.33.218": {
+    "asn": 30058,
+    "org": "FDCservers.net",
+    "isp": "FDCservers.net",
+    "country_code": "FR",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "2a01:ecc0:4c0:171::2": {
+    "asn": 207957,
+    "org": "SERV.HOST GROUP LTD",
+    "isp": "SERV.HOST GROUP LTD",
+    "country_code": "DE",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "2a00:b703:fff1:209::1": {
+    "asn": 215540,
+    "org": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "isp": "GLOBAL CONNECTIVITY SOLUTIONS LLP",
+    "country_code": "NL",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "145.79.177.201": {
+    "asn": 210699,
+    "org": "WEDEPLOY SAS",
+    "isp": "WEDEPLOY SAS",
+    "country_code": "DE",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "156.226.174.41": {
+    "asn": 61112,
+    "org": "Akile LTD",
+    "isp": "AKILE LTD",
+    "country_code": "DE",
+    "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "83.147.19.242": {
+    "asn": 215311,
+    "org": "REGXA LLC",
+    "isp": "Regxa Company for Information Technology Ltd",
+    "country_code": "GB",
+    "fetched_at": "2026-12-13T01:18:34Z"
   }
 }
