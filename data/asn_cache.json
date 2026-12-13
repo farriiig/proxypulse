@@ -5513,7 +5513,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-13T01:56:09Z"
+    "fetched_at": "2026-12-13T16:11:38Z"
   },
   "67.220.85.46": {
     "asn": 63023,
@@ -5527,7 +5527,7 @@
     "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-13T01:56:09Z"
+    "fetched_at": "2026-12-13T16:11:38Z"
   },
   "2404:8c80:ff00::13f": {
     "asn": 206300,
@@ -8985,7 +8985,7 @@
     "org": "Datacamp Limited",
     "isp": "Datacamp Limited",
     "country_code": "SE",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-13T16:11:38Z"
   },
   "38.128.66.241": {
     "asn": 63023,
@@ -9006,7 +9006,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-10T02:15:36Z"
+    "fetched_at": "2026-12-13T16:11:38Z"
   },
   "185.56.45.79": {
     "asn": 399486,
@@ -13613,5 +13613,40 @@
     "isp": "Regxa Company for Information Technology Ltd",
     "country_code": "GB",
     "fetched_at": "2026-12-13T01:18:34Z"
+  },
+  "5.34.178.120": {
+    "asn": 8254,
+    "org": "Green Floid LLC",
+    "isp": "ROUTE 95 LLC",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T16:11:38Z"
+  },
+  "16.216.65.71": {
+    "asn": 402799,
+    "org": "WawaCloud Inc",
+    "isp": "WawaCloud Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T16:11:38Z"
+  },
+  "38.143.66.146": {
+    "asn": 63023,
+    "org": "GLOBALTELEHOST Corp.",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T16:11:38Z"
+  },
+  "82.24.142.18": {
+    "asn": 219258,
+    "org": "ESIMPSON LLC",
+    "isp": "ESIMPSON LLC",
+    "country_code": "FR",
+    "fetched_at": "2026-12-13T16:11:38Z"
+  },
+  "2607:9000:800:53ae::a": {
+    "asn": 11878,
+    "org": "tzulo, inc.",
+    "isp": "tzulo, inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-13T16:11:38Z"
   }
 }
