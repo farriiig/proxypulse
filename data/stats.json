@@ -1,33 +1,34 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-14T06:31:20Z",
+  "generated_at": "2026-12-15T03:48:15Z",
   "test_level": "TCP pre-check + bounded end-to-end egress validation",
   "egress_test_level": "sing-box tunnel + Cloudflare final IP/country check",
   "source_count": 1,
   "source_ok": 1,
-  "discovered_nodes": 427,
-  "scanned_nodes": 427,
-  "online_nodes": 353,
-  "offline_nodes": 74,
-  "online_rate": 82.7,
-  "avg_score": 86.7,
-  "avg_gaming_score": 79.2,
-  "avg_latency_ms": 130.0,
-  "reality_nodes": 71,
+  "discovered_nodes": 463,
+  "scanned_nodes": 463,
+  "online_nodes": 393,
+  "offline_nodes": 70,
+  "online_rate": 84.9,
+  "avg_score": 84.8,
+  "avg_gaming_score": 76.0,
+  "avg_latency_ms": 137.8,
+  "reality_nodes": 74,
   "protocols": {
-    "hysteria2": 80,
-    "ss": 141,
-    "trojan": 7,
-    "vless": 80,
-    "vmess": 119
+    "hysteria2": 78,
+    "ss": 159,
+    "trojan": 11,
+    "vless": 90,
+    "vmess": 125
   },
   "statuses": {
-    "DEGRADING": 8,
-    "HEALTHY": 210,
-    "NEW": 33,
-    "OFFLINE": 74,
+    "DEGRADING": 93,
+    "HEALTHY": 165,
+    "NEW": 34,
+    "OFFLINE": 70,
+    "RECOVERED": 3,
     "STABLE": 93,
-    "WEAK": 9
+    "WEAK": 5
   },
   "subscriptions": {
     "recommended": {
@@ -115,7 +116,7 @@
       "qr_path": "subscriptions/qr/gaming.svg"
     },
     "reality": {
-      "count": 71,
+      "count": 74,
       "path": "subscriptions/reality.txt",
       "base64_path": "subscriptions/reality.base64.txt",
       "qr_path": "subscriptions/qr/reality.svg"
@@ -139,13 +140,13 @@
       "qr_path": "subscriptions/qr/ss.svg"
     },
     "trojan": {
-      "count": 7,
+      "count": 11,
       "path": "subscriptions/trojan.txt",
       "base64_path": "subscriptions/trojan.base64.txt",
       "qr_path": "subscriptions/qr/trojan.svg"
     },
     "vless": {
-      "count": 79,
+      "count": 88,
       "path": "subscriptions/vless.txt",
       "base64_path": "subscriptions/vless.base64.txt",
       "qr_path": "subscriptions/qr/vless.svg"
@@ -164,26 +165,42 @@
       "base64_path": "subscriptions/countries/us.base64.txt",
       "qr_path": "subscriptions/countries/qr/us.svg",
       "code": "US",
-      "asn_count": 18
+      "asn_count": 16
+    },
+    "jp": {
+      "count": 23,
+      "path": "subscriptions/countries/jp.txt",
+      "base64_path": "subscriptions/countries/jp.base64.txt",
+      "qr_path": "subscriptions/countries/qr/jp.svg",
+      "code": "JP",
+      "asn_count": 4
+    },
+    "fr": {
+      "count": 15,
+      "path": "subscriptions/countries/fr.txt",
+      "base64_path": "subscriptions/countries/fr.base64.txt",
+      "qr_path": "subscriptions/countries/qr/fr.svg",
+      "code": "FR",
+      "asn_count": 2
+    },
+    "de": {
+      "count": 7,
+      "path": "subscriptions/countries/de.txt",
+      "base64_path": "subscriptions/countries/de.base64.txt",
+      "qr_path": "subscriptions/countries/qr/de.svg",
+      "code": "DE",
+      "asn_count": 3
     },
     "nl": {
-      "count": 27,
+      "count": 7,
       "path": "subscriptions/countries/nl.txt",
       "base64_path": "subscriptions/countries/nl.base64.txt",
       "qr_path": "subscriptions/countries/qr/nl.svg",
       "code": "NL",
       "asn_count": 6
     },
-    "fr": {
-      "count": 24,
-      "path": "subscriptions/countries/fr.txt",
-      "base64_path": "subscriptions/countries/fr.base64.txt",
-      "qr_path": "subscriptions/countries/qr/fr.svg",
-      "code": "FR",
-      "asn_count": 3
-    },
     "ca": {
-      "count": 8,
+      "count": 6,
       "path": "subscriptions/countries/ca.txt",
       "base64_path": "subscriptions/countries/ca.base64.txt",
       "qr_path": "subscriptions/countries/qr/ca.svg",
@@ -191,58 +208,42 @@
       "asn_count": 2
     },
     "gb": {
-      "count": 5,
+      "count": 3,
       "path": "subscriptions/countries/gb.txt",
       "base64_path": "subscriptions/countries/gb.base64.txt",
       "qr_path": "subscriptions/countries/qr/gb.svg",
       "code": "GB",
-      "asn_count": 3
+      "asn_count": 2
     },
-    "se": {
-      "count": 4,
-      "path": "subscriptions/countries/se.txt",
-      "base64_path": "subscriptions/countries/se.base64.txt",
-      "qr_path": "subscriptions/countries/qr/se.svg",
-      "code": "SE",
-      "asn_count": 3
-    },
-    "de": {
-      "count": 3,
-      "path": "subscriptions/countries/de.txt",
-      "base64_path": "subscriptions/countries/de.base64.txt",
-      "qr_path": "subscriptions/countries/qr/de.svg",
-      "code": "DE",
+    "au": {
+      "count": 1,
+      "path": "subscriptions/countries/au.txt",
+      "base64_path": "subscriptions/countries/au.base64.txt",
+      "qr_path": "subscriptions/countries/qr/au.svg",
+      "code": "AU",
       "asn_count": 1
     },
-    "ch": {
+    "kr": {
       "count": 1,
-      "path": "subscriptions/countries/ch.txt",
-      "base64_path": "subscriptions/countries/ch.base64.txt",
-      "qr_path": "subscriptions/countries/qr/ch.svg",
-      "code": "CH",
-      "asn_count": 1
-    },
-    "ee": {
-      "count": 1,
-      "path": "subscriptions/countries/ee.txt",
-      "base64_path": "subscriptions/countries/ee.base64.txt",
-      "qr_path": "subscriptions/countries/qr/ee.svg",
-      "code": "EE",
+      "path": "subscriptions/countries/kr.txt",
+      "base64_path": "subscriptions/countries/kr.base64.txt",
+      "qr_path": "subscriptions/countries/qr/kr.svg",
+      "code": "KR",
       "asn_count": 1
     }
   },
   "egress_tested_nodes": 200,
-  "egress_verified_nodes": 173,
-  "egress_geolocated_nodes": 173,
-  "egress_success_rate": 86.5,
+  "egress_verified_nodes": 175,
+  "egress_geolocated_nodes": 175,
+  "egress_success_rate": 87.5,
   "egress_failure_reasons": {
-    "TLS_HANDSHAKE": 14,
-    "OTHER": 9,
-    "EGRESS_TIMEOUT": 4
+    "TLS_HANDSHAKE": 13,
+    "EGRESS_TIMEOUT": 7,
+    "OTHER": 5
   },
   "median_survival_score": 100.0,
-  "asn_diversity_count": 28,
-  "asn_enriched_nodes": 173,
+  "asn_diversity_count": 30,
+  "asn_enriched_nodes": 175,
   "egress_country_count": 9,
   "egress_runtime_available": true,
   "settings": {
