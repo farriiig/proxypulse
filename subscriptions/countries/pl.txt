@@ -1,1 +1,0 @@
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?encryption=none&security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&type=grpc#🇸🇪
