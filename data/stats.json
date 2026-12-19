@@ -1,34 +1,34 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-19T06:26:53Z",
+  "generated_at": "2026-12-19T13:22:40Z",
   "test_level": "TCP pre-check + bounded end-to-end egress validation",
   "egress_test_level": "sing-box tunnel + Cloudflare final IP/country check",
   "source_count": 1,
   "source_ok": 1,
-  "discovered_nodes": 1404,
+  "discovered_nodes": 1367,
   "scanned_nodes": 800,
-  "online_nodes": 757,
-  "offline_nodes": 43,
-  "online_rate": 94.6,
-  "avg_score": 92.2,
-  "avg_gaming_score": 87.3,
-  "avg_latency_ms": 66.2,
-  "reality_nodes": 38,
+  "online_nodes": 769,
+  "offline_nodes": 31,
+  "online_rate": 96.1,
+  "avg_score": 89.8,
+  "avg_gaming_score": 83.2,
+  "avg_latency_ms": 94.0,
+  "reality_nodes": 35,
   "protocols": {
-    "hysteria2": 55,
-    "ss": 213,
-    "trojan": 3,
-    "vless": 44,
-    "vmess": 485
+    "hysteria2": 38,
+    "ss": 212,
+    "trojan": 4,
+    "vless": 39,
+    "vmess": 507
   },
   "statuses": {
-    "DEGRADING": 5,
-    "HEALTHY": 651,
-    "NEW": 11,
-    "OFFLINE": 43,
+    "DEGRADING": 101,
+    "HEALTHY": 492,
+    "NEW": 79,
+    "OFFLINE": 31,
     "RECOVERED": 1,
-    "STABLE": 84,
-    "WEAK": 5
+    "STABLE": 94,
+    "WEAK": 2
   },
   "subscriptions": {
     "recommended": {
@@ -116,7 +116,7 @@
       "qr_path": "subscriptions/qr/gaming.svg"
     },
     "reality": {
-      "count": 38,
+      "count": 35,
       "path": "subscriptions/reality.txt",
       "base64_path": "subscriptions/reality.base64.txt",
       "qr_path": "subscriptions/qr/reality.svg"
@@ -128,7 +128,7 @@
       "qr_path": "subscriptions/qr/healthy.svg"
     },
     "hysteria2": {
-      "count": 12,
+      "count": 8,
       "path": "subscriptions/hysteria2.txt",
       "base64_path": "subscriptions/hysteria2.base64.txt",
       "qr_path": "subscriptions/qr/hysteria2.svg"
@@ -140,13 +140,13 @@
       "qr_path": "subscriptions/qr/ss.svg"
     },
     "trojan": {
-      "count": 3,
+      "count": 4,
       "path": "subscriptions/trojan.txt",
       "base64_path": "subscriptions/trojan.base64.txt",
       "qr_path": "subscriptions/qr/trojan.svg"
     },
     "vless": {
-      "count": 44,
+      "count": 39,
       "path": "subscriptions/vless.txt",
       "base64_path": "subscriptions/vless.base64.txt",
       "qr_path": "subscriptions/qr/vless.svg"
@@ -165,10 +165,10 @@
       "base64_path": "subscriptions/countries/us.base64.txt",
       "qr_path": "subscriptions/countries/qr/us.svg",
       "code": "US",
-      "asn_count": 7
+      "asn_count": 14
     },
     "ca": {
-      "count": 20,
+      "count": 19,
       "path": "subscriptions/countries/ca.txt",
       "base64_path": "subscriptions/countries/ca.base64.txt",
       "qr_path": "subscriptions/countries/qr/ca.svg",
@@ -177,16 +177,15 @@
     }
   },
   "egress_tested_nodes": 200,
-  "egress_verified_nodes": 197,
-  "egress_geolocated_nodes": 197,
-  "egress_success_rate": 98.5,
+  "egress_verified_nodes": 199,
+  "egress_geolocated_nodes": 199,
+  "egress_success_rate": 99.5,
   "egress_failure_reasons": {
-    "EGRESS_TIMEOUT": 2,
-    "TLS_HANDSHAKE": 1
+    "OTHER": 1
   },
   "median_survival_score": 70.0,
-  "asn_diversity_count": 7,
-  "asn_enriched_nodes": 180,
+  "asn_diversity_count": 14,
+  "asn_enriched_nodes": 199,
   "egress_country_count": 2,
   "egress_runtime_available": true,
   "settings": {
