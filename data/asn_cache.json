@@ -10417,10 +10417,10 @@
   },
   "67.220.73.167": {
     "asn": 63023,
-    "org": "GTHost",
+    "org": "objx.net",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-22T16:24:25Z"
+    "fetched_at": "2026-12-23T00:33:57Z"
   },
   "104.238.140.45": {
     "asn": 20473,
@@ -10707,7 +10707,7 @@
     "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-22T22:32:16Z"
+    "fetched_at": "2026-12-23T00:33:57Z"
   },
   "38.64.138.187": {
     "asn": 63023,
@@ -17526,5 +17526,19 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-22T11:46:12Z"
+  },
+  "82.102.31.202": {
+    "asn": 9009,
+    "org": "M247 Ltd Las Vegas",
+    "isp": "M247 Europe SRL",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T00:33:57Z"
+  },
+  "169.197.140.219": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T00:33:57Z"
   }
 }
