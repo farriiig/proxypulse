@@ -17673,5 +17673,75 @@
     "isp": "GSL Networks Pty LTD",
     "country_code": "TM",
     "fetched_at": "2026-12-23T15:51:46Z"
+  },
+  "148.72.132.152": {
+    "asn": 30083,
+    "org": "velia.net",
+    "isp": "velia.net",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "2400:8901::2000:41ff:fe2a:5676": {
+    "asn": 63949,
+    "org": "Akamai Technologies, Inc.",
+    "isp": "Akamai Technologies, Inc.",
+    "country_code": "SG",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "2603:c02b:306:d400:0:434e:c62b:5e7": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "SG",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "139.64.165.217": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "2604:2dc0:202:200::9d4": {
+    "asn": 16276,
+    "org": "OVH US LLC",
+    "isp": "OVH SAS",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "38.143.66.204": {
+    "asn": 63023,
+    "org": "GLOBALTELEHOST Corp",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "2600:1f14:1cbb:a300:9e39:df40:c4c6:6b31": {
+    "asn": 16509,
+    "org": "Amazon.com, Inc.",
+    "isp": "Amazon.com, Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "172.252.128.151": {
+    "asn": 30088,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "167.88.61.119": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
+  },
+  "172.252.128.160": {
+    "asn": 30088,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-23T21:23:46Z"
   }
 }
