@@ -10343,7 +10343,7 @@
     "org": "Baykov Ilya Sergeevich",
     "isp": "Ilia Baikov",
     "country_code": "US",
-    "fetched_at": "2026-11-22T16:24:25Z"
+    "fetched_at": "2026-12-24T17:49:29Z"
   },
   "2a11:840:67:1b:216:3eff:fe3e:6652": {
     "asn": 136258,
@@ -10672,7 +10672,7 @@
     "org": "Contabo Inc.",
     "isp": "Contabo Inc.",
     "country_code": "US",
-    "fetched_at": "2026-11-22T22:32:16Z"
+    "fetched_at": "2026-12-24T17:49:29Z"
   },
   "142.171.48.179": {
     "asn": 35916,
@@ -10994,7 +10994,7 @@
     "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-24T02:19:30Z"
+    "fetched_at": "2026-12-24T17:49:29Z"
   },
   "167.88.63.37": {
     "asn": 63023,
@@ -17925,5 +17925,47 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-24T10:40:02Z"
+  },
+  "38.91.100.98": {
+    "asn": 63023,
+    "org": "GLOBALTELEHOST Corp",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-24T17:49:29Z"
+  },
+  "216.152.155.210": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-24T17:49:29Z"
+  },
+  "67.220.73.147": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-24T17:49:29Z"
+  },
+  "2600:1f16:7a8:7800:1b35:d15a:4d8b:eacf": {
+    "asn": 16509,
+    "org": "Amazon.com, Inc.",
+    "isp": "Amazon.com, Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-24T17:49:29Z"
+  },
+  "87.82.63.69": {
+    "asn": 30088,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "GB",
+    "fetched_at": "2026-12-24T17:49:29Z"
+  },
+  "87.82.63.96": {
+    "asn": 30088,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "GB",
+    "fetched_at": "2026-12-24T17:49:29Z"
   }
 }
