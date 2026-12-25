@@ -2577,10 +2577,10 @@
   },
   "173.244.56.9": {
     "asn": 137409,
-    "org": "LogicWeb Inc.",
+    "org": "GSL Networks Pty LTD",
     "isp": "GSL Networks Pty LTD",
     "country_code": "US",
-    "fetched_at": "2026-11-25T08:49:59Z"
+    "fetched_at": "2026-12-25T10:48:04Z"
   },
   "45.207.207.25": {
     "asn": 402506,
@@ -10196,7 +10196,7 @@
     "org": "Datacamp Limited",
     "isp": "Datacamp Limited",
     "country_code": "US",
-    "fetched_at": "2026-11-21T02:28:02Z"
+    "fetched_at": "2026-12-25T10:48:04Z"
   },
   "23.157.88.43": {
     "asn": 63023,
@@ -10445,10 +10445,10 @@
   },
   "172.111.38.72": {
     "asn": 63023,
-    "org": "GLOBALTELEHOST Corp.",
+    "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-22T16:24:25Z"
+    "fetched_at": "2026-12-25T10:48:04Z"
   },
   "193.108.119.2": {
     "asn": 63023,
@@ -18135,5 +18135,47 @@
     "isp": "velia.net",
     "country_code": "US",
     "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "23.154.136.13": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T10:48:04Z"
+  },
+  "188.40.198.239": {
+    "asn": 24940,
+    "org": "Hetzner Online GmbH",
+    "isp": "Hetzner Online GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-25T10:48:04Z"
+  },
+  "107.158.254.10": {
+    "asn": 62904,
+    "org": "Surefire Media Group Inc",
+    "isp": "Eonix Corporation",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T10:48:04Z"
+  },
+  "95.173.217.116": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T10:48:04Z"
+  },
+  "45.39.70.24": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T10:48:04Z"
+  },
+  "38.91.101.15": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T10:48:04Z"
   }
 }
