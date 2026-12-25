@@ -18177,5 +18177,12 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-25T10:48:04Z"
+  },
+  "148.72.133.96": {
+    "asn": 30083,
+    "org": "velia.net",
+    "isp": "velia.net",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T17:51:01Z"
   }
 }

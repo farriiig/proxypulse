@@ -1,1 +1,0 @@
-vless://9955847f-fa71-4179-8123-1a30c275f51a@104.17.129.181:8443?security=tls&fp=chrome&packet-encoding=xudp&sni=uk.safebridge.ir&type=ws&headerType=none&host=uk.safebridge.ir&path=/#🇺🇸
