@@ -1,0 +1,1 @@
+vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?type=ws&security=tls&sni=freenettunneling.sahanwickraramasinghe.tech&alpn=http/1.1&host=freenettunneling.sahanwickraramasinghe.tech&path=/#🇺🇸

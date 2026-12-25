@@ -9416,10 +9416,10 @@
   },
   "209.200.246.148": {
     "asn": 215311,
-    "org": "REGXA LLC",
+    "org": "Regxa Company for Information Technology Ltd",
     "isp": "Regxa Company for Information Technology Ltd",
     "country_code": "CA",
-    "fetched_at": "2026-11-14T06:41:57Z"
+    "fetched_at": "2026-12-25T03:12:52Z"
   },
   "2001:41d0:701:1100::b4b7": {
     "asn": 16276,
@@ -18051,5 +18051,89 @@
     "isp": "GTHost",
     "country_code": "GB",
     "fetched_at": "2026-12-24T23:04:16Z"
+  },
+  "23.108.41.85": {
+    "asn": 393886,
+    "org": "Leaseweb USA, Inc.",
+    "isp": "Leaseweb USA, Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "216.152.155.197": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "38.128.66.237": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "142.202.49.117": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "162.251.61.152": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "38.83.113.67": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "188.208.48.133": {
+    "asn": 212238,
+    "org": "Lite Info LLC",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "192.155.102.31": {
+    "asn": 30083,
+    "org": "velia.net",
+    "isp": "velia.net",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "172.111.36.178": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "162.251.61.63": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "38.128.66.176": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
+  },
+  "162.211.121.68": {
+    "asn": 30083,
+    "org": "velia.net",
+    "isp": "velia.net",
+    "country_code": "US",
+    "fetched_at": "2026-12-25T03:12:52Z"
   }
 }
