@@ -1,8 +1,8 @@
 {
   "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/main/configs/proxy_configs_tested.txt": {
-    "total_fetches": 379,
-    "successful_fetches": 379,
+    "total_fetches": 380,
+    "successful_fetches": 380,
     "reliability": 100.0,
-    "reputation": 99.7
+    "reputation": 99.6
   }
 }
