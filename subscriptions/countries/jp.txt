@@ -1,1 +1,1 @@
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=qq&type=ws&host=jp3.yohototo.top&path=/tyxyws#🇺🇸
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.193.56:443?encryption=none&security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&type=ws&host=xx.jimobenpao.com&path=/#🇺🇸

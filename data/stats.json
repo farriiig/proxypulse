@@ -1,33 +1,33 @@
 {
   "version": "1.3.0",
-  "generated_at": "2026-12-27T07:23:06Z",
+  "generated_at": "2026-12-27T15:26:56Z",
   "test_level": "TCP pre-check + bounded end-to-end egress validation",
   "egress_test_level": "sing-box tunnel + Cloudflare final IP/country check",
   "source_count": 1,
   "source_ok": 1,
-  "discovered_nodes": 1563,
+  "discovered_nodes": 911,
   "scanned_nodes": 800,
-  "online_nodes": 778,
-  "offline_nodes": 22,
-  "online_rate": 97.2,
-  "avg_score": 93.1,
-  "avg_gaming_score": 88.6,
-  "avg_latency_ms": 59.7,
-  "reality_nodes": 32,
+  "online_nodes": 734,
+  "offline_nodes": 66,
+  "online_rate": 91.8,
+  "avg_score": 88.9,
+  "avg_gaming_score": 81.9,
+  "avg_latency_ms": 108.9,
+  "reality_nodes": 31,
   "protocols": {
-    "hysteria2": 26,
-    "ss": 269,
+    "hysteria2": 71,
+    "ss": 253,
     "trojan": 3,
-    "vless": 62,
-    "vmess": 440
+    "vless": 59,
+    "vmess": 414
   },
   "statuses": {
-    "DEGRADING": 3,
-    "HEALTHY": 694,
-    "NEW": 12,
-    "OFFLINE": 22,
-    "STABLE": 67,
-    "WEAK": 2
+    "DEGRADING": 55,
+    "HEALTHY": 464,
+    "NEW": 55,
+    "OFFLINE": 66,
+    "STABLE": 153,
+    "WEAK": 7
   },
   "subscriptions": {
     "recommended": {
@@ -115,7 +115,7 @@
       "qr_path": "subscriptions/qr/gaming.svg"
     },
     "reality": {
-      "count": 32,
+      "count": 31,
       "path": "subscriptions/reality.txt",
       "base64_path": "subscriptions/reality.base64.txt",
       "qr_path": "subscriptions/qr/reality.svg"
@@ -127,7 +127,7 @@
       "qr_path": "subscriptions/qr/healthy.svg"
     },
     "hysteria2": {
-      "count": 4,
+      "count": 9,
       "path": "subscriptions/hysteria2.txt",
       "base64_path": "subscriptions/hysteria2.base64.txt",
       "qr_path": "subscriptions/qr/hysteria2.svg"
@@ -139,13 +139,13 @@
       "qr_path": "subscriptions/qr/ss.svg"
     },
     "trojan": {
-      "count": 3,
+      "count": 2,
       "path": "subscriptions/trojan.txt",
       "base64_path": "subscriptions/trojan.base64.txt",
       "qr_path": "subscriptions/qr/trojan.svg"
     },
     "vless": {
-      "count": 62,
+      "count": 59,
       "path": "subscriptions/vless.txt",
       "base64_path": "subscriptions/vless.base64.txt",
       "qr_path": "subscriptions/qr/vless.svg"
@@ -159,31 +159,23 @@
   },
   "country_subscriptions": {
     "us": {
-      "count": 74,
+      "count": 75,
       "path": "subscriptions/countries/us.txt",
       "base64_path": "subscriptions/countries/us.base64.txt",
       "qr_path": "subscriptions/countries/qr/us.svg",
       "code": "US",
-      "asn_count": 15
+      "asn_count": 11
     },
     "ca": {
-      "count": 24,
+      "count": 8,
       "path": "subscriptions/countries/ca.txt",
       "base64_path": "subscriptions/countries/ca.base64.txt",
       "qr_path": "subscriptions/countries/qr/ca.svg",
       "code": "CA",
-      "asn_count": 4
-    },
-    "sg": {
-      "count": 5,
-      "path": "subscriptions/countries/sg.txt",
-      "base64_path": "subscriptions/countries/sg.base64.txt",
-      "qr_path": "subscriptions/countries/qr/sg.svg",
-      "code": "SG",
       "asn_count": 2
     },
     "mx": {
-      "count": 3,
+      "count": 4,
       "path": "subscriptions/countries/mx.txt",
       "base64_path": "subscriptions/countries/mx.base64.txt",
       "qr_path": "subscriptions/countries/qr/mx.svg",
@@ -205,20 +197,26 @@
       "qr_path": "subscriptions/countries/qr/jp.svg",
       "code": "JP",
       "asn_count": 1
+    },
+    "sg": {
+      "count": 1,
+      "path": "subscriptions/countries/sg.txt",
+      "base64_path": "subscriptions/countries/sg.base64.txt",
+      "qr_path": "subscriptions/countries/qr/sg.svg",
+      "code": "SG",
+      "asn_count": 1
     }
   },
   "egress_tested_nodes": 200,
-  "egress_verified_nodes": 191,
-  "egress_geolocated_nodes": 191,
-  "egress_success_rate": 95.5,
+  "egress_verified_nodes": 199,
+  "egress_geolocated_nodes": 199,
+  "egress_success_rate": 99.5,
   "egress_failure_reasons": {
-    "EGRESS_TIMEOUT": 5,
-    "OTHER": 3,
-    "TLS_HANDSHAKE": 1
+    "EGRESS_TIMEOUT": 1
   },
-  "median_survival_score": 85.0,
-  "asn_diversity_count": 19,
-  "asn_enriched_nodes": 191,
+  "median_survival_score": 81.3,
+  "asn_diversity_count": 13,
+  "asn_enriched_nodes": 199,
   "egress_country_count": 6,
   "egress_runtime_available": true,
   "settings": {
