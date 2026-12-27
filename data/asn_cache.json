@@ -9685,7 +9685,7 @@
     "org": "Alibaba Cloud - US",
     "isp": "Alibaba US Technology Co., Ltd.",
     "country_code": "US",
-    "fetched_at": "2026-11-17T02:30:23Z"
+    "fetched_at": "2026-12-27T07:23:31Z"
   },
   "77.90.15.140": {
     "asn": 215365,
@@ -18527,5 +18527,138 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-27T00:56:17Z"
+  },
+  "2603:c024:450f:f67e:f797:e2ea:1537:f2d5": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "SG",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "2603:c024:450d:4620:2b39:a47e:b0ec:8c8f": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "SG",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "45.61.188.158": {
+    "asn": 53667,
+    "org": "FranTech Solutions",
+    "isp": "FranTech Solutions",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "66.163.123.72": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "38.99.82.48": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "67.219.151.70": {
+    "asn": 54455,
+    "org": "MadeIT inc.",
+    "isp": "MadeIT inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "66.163.123.122": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "67.220.95.38": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "129.146.20.52": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "2a03:4000:6:b8c8:5444:d6ff:fe93:ed04": {
+    "asn": 197540,
+    "org": "netcup GmbH",
+    "isp": "netcup GmbH",
+    "country_code": "DE",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "172.111.38.10": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "142.202.48.81": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "38.91.101.189": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "38.107.226.11": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "216.106.176.112": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "23.154.136.86": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "38.107.226.157": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "2600:1f11:fbe:f00:d5f5:e379:69a:f003": {
+    "asn": 16509,
+    "org": "Amazon Data Services Canada",
+    "isp": "Amazon.com, Inc.",
+    "country_code": "CA",
+    "fetched_at": "2026-12-27T07:23:31Z"
+  },
+  "169.197.141.91": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-27T07:23:31Z"
   }
 }
