@@ -6759,7 +6759,7 @@
     "org": "Lite Info LLC",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-24T14:23:50Z"
+    "fetched_at": "2026-12-28T01:20:57Z"
   },
   "45.86.51.142": {
     "asn": 63023,
@@ -18793,5 +18793,61 @@
     "isp": "Datacamp Limited",
     "country_code": "US",
     "fetched_at": "2026-12-27T20:46:19Z"
+  },
+  "2603:c024:451a:ed01:0:fd40:5a0a:63fa": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "SG",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "2603:c024:450d:4620:520d:5af4:5f55:30ac": {
+    "asn": 31898,
+    "org": "Oracle Corporation",
+    "isp": "Oracle Corporation",
+    "country_code": "SG",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "167.88.61.28": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "173.208.189.234": {
+    "asn": 32097,
+    "org": "WholeSale Internet, Inc.",
+    "isp": "WholeSale Internet, Inc.",
+    "country_code": "US",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "38.114.121.182": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "2600:1f11:cab:b600:f1f2:82:3d39:6ff2": {
+    "asn": 16509,
+    "org": "Amazon Data Services Canada",
+    "isp": "Amazon.com, Inc.",
+    "country_code": "CA",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "162.251.60.93": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-28T01:20:57Z"
+  },
+  "188.208.48.142": {
+    "asn": 212238,
+    "org": "Lite Info LLC",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-28T01:20:57Z"
   }
 }
