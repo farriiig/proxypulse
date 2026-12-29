@@ -2304,10 +2304,10 @@
   },
   "173.244.56.6": {
     "asn": 137409,
-    "org": "LogicWeb Inc.",
+    "org": "LogicWeb Inc",
     "isp": "GSL Networks Pty LTD",
     "country_code": "US",
-    "fetched_at": "2026-11-28T08:02:04Z"
+    "fetched_at": "2026-12-29T03:46:40Z"
   },
   "51.79.64.198": {
     "asn": 16276,
@@ -18856,5 +18856,40 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-28T20:54:26Z"
+  },
+  "108.165.122.252": {
+    "asn": 399646,
+    "org": "Snaju Development",
+    "isp": "Snaju Development",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T03:46:40Z"
+  },
+  "38.128.66.142": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T03:46:40Z"
+  },
+  "216.152.155.73": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T03:46:40Z"
+  },
+  "38.64.138.228": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T03:46:40Z"
+  },
+  "162.251.61.232": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T03:46:40Z"
   }
 }
