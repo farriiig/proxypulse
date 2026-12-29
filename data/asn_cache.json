@@ -1317,10 +1317,10 @@
   },
   "38.110.1.246": {
     "asn": 63023,
-    "org": "GLOBALTELEHOST Corp.",
+    "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-11-29T03:48:14Z"
+    "fetched_at": "2026-12-29T12:46:37Z"
   },
   "57.129.132.223": {
     "asn": 16276,
@@ -7351,10 +7351,10 @@
   },
   "134.195.196.211": {
     "asn": 62563,
-    "org": "GLOBALTELEHOST Corp.",
+    "org": "GLOBALTELEHOST Corp",
     "isp": "GLOBALTELEHOST Corp.",
     "country_code": "CA",
-    "fetched_at": "2026-11-29T03:48:14Z"
+    "fetched_at": "2026-12-29T12:46:37Z"
   },
   "23.162.200.198": {
     "asn": 62563,
@@ -18891,5 +18891,96 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-29T03:46:40Z"
+  },
+  "142.202.48.44": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.221": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.105": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "38.107.226.252": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.241": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.195": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.191": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "157.254.25.133": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.149": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "169.197.141.210": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "157.254.25.151": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "216.106.183.40": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
+  },
+  "216.106.176.109": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-29T12:46:37Z"
   }
 }
