@@ -2,15 +2,15 @@
   {
     "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/main/configs/proxy_configs_tested.txt",
     "status": "ok",
-    "fetch_ms": 171.6,
-    "bytes_read": 941296,
-    "fetched": 2679,
-    "valid": 2673,
-    "unique": 2673,
-    "total_fetches": 392,
-    "successful_fetches": 392,
+    "fetch_ms": 128.5,
+    "bytes_read": 849687,
+    "fetched": 2396,
+    "valid": 2390,
+    "unique": 2390,
+    "total_fetches": 393,
+    "successful_fetches": 393,
     "reliability": 100.0,
-    "reputation": 99.6,
+    "reputation": 99.7,
     "error": null
   }
 ]
