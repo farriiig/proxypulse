@@ -19136,5 +19136,26 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-30T17:46:04Z"
+  },
+  "2.27.20.54": {
+    "asn": 215439,
+    "org": "PLAY2GO INTERNATIONAL LIMITED",
+    "isp": "PLAY2GO INTERNATIONAL LIMITED",
+    "country_code": "DE",
+    "fetched_at": "2026-12-30T23:45:33Z"
+  },
+  "172.111.38.170": {
+    "asn": 63023,
+    "org": "GLOBALTELEHOST Corp",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T23:45:33Z"
+  },
+  "84.20.18.99": {
+    "asn": 212238,
+    "org": "Datacamp Limited",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T23:45:33Z"
   }
 }
