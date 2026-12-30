@@ -7361,7 +7361,7 @@
     "org": "GLOBALTELEHOST Corp.",
     "isp": "GLOBALTELEHOST Corp.",
     "country_code": "CA",
-    "fetched_at": "2026-11-29T03:48:14Z"
+    "fetched_at": "2026-12-30T01:56:12Z"
   },
   "149.88.23.202": {
     "asn": 212238,
@@ -19066,5 +19066,68 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2026-12-29T20:51:40Z"
+  },
+  "167.88.62.206": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "2a05:9402::161": {
+    "asn": 204957,
+    "org": "ROUTE 95 LLC",
+    "isp": "ROUTE 95 LLC",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "67.220.85.159": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "176.116.33.133": {
+    "asn": 212238,
+    "org": "Lite Info LLC",
+    "isp": "Datacamp Limited",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "169.197.141.13": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "169.197.141.98": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "67.220.73.93": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "216.106.178.219": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
+  },
+  "169.197.141.99": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2026-12-30T01:56:12Z"
   }
 }
