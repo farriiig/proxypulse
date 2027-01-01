@@ -19157,5 +19157,75 @@
     "isp": "Datacamp Limited",
     "country_code": "US",
     "fetched_at": "2026-12-30T23:45:33Z"
+  },
+  "47.88.79.11": {
+    "asn": 45102,
+    "org": "Alibaba US Technology Co., Ltd.",
+    "isp": "Alibaba US Technology Co., Ltd.",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "38.68.134.232": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "185.242.5.114": {
+    "asn": 9009,
+    "org": "M247 Ltd Las Vegas",
+    "isp": "M247 Europe SRL",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "204.12.213.66": {
+    "asn": 32097,
+    "org": "Pebod",
+    "isp": "WholeSale Internet Inc",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "23.175.144.181": {
+    "asn": 397391,
+    "org": "Hop One Networks LLC",
+    "isp": "Hop One Networks LLC",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "38.91.100.235": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "67.220.85.167": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "38.22.17.16": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "142.202.48.54": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "169.197.141.231": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "US",
+    "fetched_at": "2027-01-01T02:51:43Z"
   }
 }
