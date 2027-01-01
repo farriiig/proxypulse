@@ -1,0 +1,2 @@
+vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?encryption=none&security=tls&sni=freenettunneling.sahanwickraramasinghe.tech&alpn=http/1.1&fp=360&type=ws&host=freenettunneling.sahanwickraramasinghe.tech&path=/&packetEncoding=xudp#🇺🇸
+vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?security=tls&sni=freenettunneling.sahanwickraramasinghe.tech&alpn=http/1.1&fp=chrome&type=ws&path=/&host=freenettunneling.sahanwickraramasinghe.tech&packetEncoding=xudp&encryption=none#🇺🇸

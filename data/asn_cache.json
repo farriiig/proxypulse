@@ -12244,10 +12244,10 @@
   },
   "38.91.106.159": {
     "asn": 63023,
-    "org": "GLOBALTELEHOST Corp.",
+    "org": "GTHost",
     "isp": "GTHost",
     "country_code": "US",
-    "fetched_at": "2026-12-01T18:51:26Z"
+    "fetched_at": "2027-01-01T11:25:06Z"
   },
   "38.143.66.142": {
     "asn": 63023,
@@ -12275,7 +12275,7 @@
     "org": "Unredacted Inc",
     "isp": "Unredacted Inc",
     "country_code": "US",
-    "fetched_at": "2026-12-02T04:40:05Z"
+    "fetched_at": "2027-01-01T11:25:06Z"
   },
   "2a05:9405:8000::2d9": {
     "asn": 8254,
@@ -12289,7 +12289,7 @@
     "org": "Unredacted Inc",
     "isp": "Unredacted Inc",
     "country_code": "US",
-    "fetched_at": "2026-12-02T04:40:05Z"
+    "fetched_at": "2027-01-01T11:25:06Z"
   },
   "152.233.77.111": {
     "asn": 212238,
@@ -19227,5 +19227,19 @@
     "isp": "GTHost",
     "country_code": "US",
     "fetched_at": "2027-01-01T02:51:43Z"
+  },
+  "2400:8901::2000:aff:fe06:f560": {
+    "asn": 63949,
+    "org": "Akamai Technologies Inc",
+    "isp": "Akamai Technologies Inc",
+    "country_code": "SG",
+    "fetched_at": "2027-01-01T11:25:06Z"
+  },
+  "38.114.120.8": {
+    "asn": 63023,
+    "org": "GTHost",
+    "isp": "GTHost",
+    "country_code": "GB",
+    "fetched_at": "2027-01-01T11:25:06Z"
   }
 }
