@@ -1,1 +1,2 @@
+vless://1bcc3093-5dc5-45a1-becc-4bf133cb1267@104.21.46.87:443?path=/Lunex&security=tls&alpn=h3&encryption=none&insecure=0&host=lunex.zonexbest.xyz&fp=chrome&type=ws&allowInsecure=0&sni=lunex.zonexbest.xyz#🇺🇸
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?path=/&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#🇺🇸
